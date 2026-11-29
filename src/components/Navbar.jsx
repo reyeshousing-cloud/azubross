@@ -36,7 +36,7 @@ export function Navbar() {
           : 'bg-white/98 backdrop-blur-md border-b border-slate-200/70'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 md:h-[68px] flex items-center justify-between gap-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 md:h-[68px] flex items-center justify-between gap-4 xl:gap-6">
         {/* Brand Wordmark */}
         <Link
           to="/"
@@ -57,11 +57,11 @@ export function Navbar() {
               fill="#C81E1E"
             />
           </svg>
-          <span>{SITE_CONFIG.brandShort}</span>
+          <span>{SITE_CONFIG.companyName}</span>
         </Link>
 
         {/* Desktop Links */}
-        <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-7">
+        <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-4 xl:gap-6">
           {SITE_CONFIG.navigation.map((item) => (
             <NavLink
               key={item.id}
@@ -161,7 +161,16 @@ export function Navbar() {
               </div>
               <div className="flex items-start gap-2">
                 <MapPin className="w-3.5 h-3.5 text-[#C81E1E] shrink-0 mt-0.5" />
-                <span>{SITE_CONFIG.contact.addressFull}</span>
+                <div className="space-y-1">
+                  <p>
+                    <strong className="text-[#050B1E]">{SITE_CONFIG.contact.headOffice.label}:</strong>{' '}
+                    {SITE_CONFIG.contact.headOffice.address}
+                  </p>
+                  <p>
+                    <strong className="text-[#050B1E]">{SITE_CONFIG.contact.branchOffice.label}:</strong>{' '}
+                    {SITE_CONFIG.contact.branchOffice.address}
+                  </p>
+                </div>
               </div>
               <div className="flex items-center gap-2 font-medium text-[#050B1E]">
                 <Clock className="w-3.5 h-3.5 text-[#C81E1E] shrink-0" />

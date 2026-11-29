@@ -13,7 +13,7 @@ export function HomeServicePrintingPage() {
   };
 
   const whatsappUrl = `https://wa.me/${SITE_CONFIG.contact.whatsappNumber}?text=${encodeURIComponent(
-    'Hello Azubross Ltd, I would like to place a Home Service Printing order for doorstep delivery in Mainland, Lagos.'
+    'Hello Azubross Computers Ltd, I would like to place a Home Service Printing order for doorstep delivery in Mainland, Lagos.'
   )}`;
 
   return (

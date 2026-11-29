@@ -5,7 +5,7 @@ import { Reveal } from './Reveal';
 
 export function CtaBanner() {
   const whatsappUrl = `https://wa.me/${SITE_CONFIG.contact.whatsappNumber}?text=${encodeURIComponent(
-    'Hello Azubross Ltd, I would like to place a printing order, book Home Service Printing in Mainland Lagos, or schedule NIN/BVN enrollment.'
+    'Hello Azubross Computers Ltd, I would like to place a printing order, book Home Service Printing in Mainland Lagos, or schedule NIN/BVN enrollment.'
   )}`;
 
   return (

@@ -1,16 +1,16 @@
 /**
- * Azubross Ltd — Central Business Configuration
+ * Azubross Computers Ltd — Central Business Configuration
  * Focused strictly on Commercial Printing, Home Service Printing (Mainland Lagos Delivery),
  * 2-Minute Express Passport Studio, and Licensed NIN & BVN Enrollment.
  */
 
 export const SITE_CONFIG = {
-  companyName: 'Azubross Ltd',
+  companyName: 'Azubross Computers Ltd',
   brandShort: 'Azubross',
   shortMark: 'AZ',
   tagline: 'Commercial Printing Press · Home Service Printing · Licensed NIN & BVN Services',
   description:
-    'Azubross Ltd delivers 24-hour commercial printing, 2-minute passport photography, Home Service Printing directly to your doorstep within Mainland, Lagos, and licensed NIMC NIN & BVN enrollment from Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja.',
+    'Azubross Computers Ltd delivers 24-hour commercial printing, 2-minute passport photography, Home Service Printing directly to your doorstep within Mainland, Lagos, and licensed NIMC NIN & BVN enrollment from our Ikeja Head Office and Onigbongbo Branch Office.',
 
   contact: {
     phoneDisplay: '+234 902 419 1097',
@@ -19,13 +19,23 @@ export const SITE_CONFIG = {
     secondaryPhoneHref: 'tel:+2348063506124',
     whatsappNumber: '2349024191097',
     whatsappDisplay: '+234 902 419 1097',
-    email: 'hello@azubross.ng',
+    email: 'azubrossconcerns@gmail.com',
     locationShort: 'Ikeja, Mainland Lagos',
-    addressFull: 'Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos, Nigeria',
+    headOffice: {
+      label: 'Head Office',
+      address: 'Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos',
+    },
+    branchOffice: {
+      label: 'Branch Office',
+      address: 'No 22B Ibadiaran Street, Onigbongbo, Ikeja, Lagos',
+    },
+    addressFull: 'Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos',
+    topBarAddress: 'Ikeja Head Office (Mammy Market) & Onigbongbo Branch (22B Ibadiaran St)',
     serviceHoursSummary: '24-Hour Services · We Print & Deliver Within Mainland, Lagos',
     businessHours: [
       { days: 'Service Desk', hours: '24 Hours Daily' },
-      { days: 'Walk-In Centre', hours: 'Shop A400, Mammy Market' },
+      { days: 'Head Office', hours: 'Shop A400, Mammy Market' },
+      { days: 'Branch Office', hours: '22B Ibadiaran St, Onigbongbo' },
       { days: 'Doorstep Delivery', hours: 'Mainland, Lagos' },
     ],
   },
@@ -47,7 +57,7 @@ export const SITE_CONFIG = {
 
   hero: {
     image: '/src/assets/images/hero_printing_identity_team_1795964037363.jpg',
-    imageAlt: 'Azubross Ltd printing press and identity services team reviewing printed proofs in Lagos',
+    imageAlt: 'Azubross Computers Ltd printing press and identity services team reviewing printed proofs in Lagos',
     headline: 'Your Trusted Partner for Printing & NIN/BVN',
     subheadline:
       'From commercial printing and 2-minute passport photos to licensed NIN & BVN enrollment—plus Home Service Printing delivered to your doorsteps within Mainland, Lagos.',
@@ -79,7 +89,7 @@ export const SITE_CONFIG = {
     kicker: 'WHO WE ARE',
     heading: 'Quality Printing & Licensed Identity Enrollment Under One Roof.',
     description:
-      'Located at Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos, Azubross Ltd combines a full-scale commercial printing press, a 2-minute express passport studio, and a licensed NIMC NIN & BVN enrollment centre.',
+      'Located at Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos, with our branch at No 22B Ibadiaran Street, Onigbongbo, Ikeja, Azubross Computers Ltd combines a full-scale commercial printing press, a 2-minute express passport studio, and a licensed NIMC NIN & BVN enrollment centre.',
     secondaryNote:
       'Need prints without leaving your home or office? Through our Home Service Printing desk, we print and deliver directly to your doorsteps within Mainland, Lagos—24 hours a day.',
     image: '/src/assets/images/about_printing_press_studio_1795964037220.jpg',
@@ -122,7 +132,7 @@ export const SITE_CONFIG = {
         'Convenient home service biometric enrollment available (T&C apply)',
       ],
       overview:
-        'As a licensed NIN and BVN agent, Azubross Ltd processes new registrations and official NIMC data updates accurately and without delay.',
+        'As a licensed NIN and BVN agent, Azubross Computers Ltd processes new registrations and official NIMC data updates accurately and without delay.',
     },
     {
       id: 'home-service-printing',

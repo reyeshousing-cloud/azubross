@@ -22,10 +22,10 @@ export function ContactPage() {
             24-Hour Service Desk · Ikeja, Mainland Lagos
           </p>
           <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-[-0.03em] text-white max-w-3xl">
-            Contact Azubross Ltd
+            Contact Azubross Computers Ltd
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-            Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos. Reach us for commercial printing, <strong className="font-bold text-white">Home Service Printing</strong> (we print and deliver to your doorsteps within Mainland, Lagos), 2-minute passport photos, or licensed NIN &amp; BVN services.
+            Head Office: Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja · Branch Office: No 22B Ibadiaran Street, Onigbongbo, Ikeja, Lagos. Reach us for commercial printing, <strong className="font-bold text-white">Home Service Printing</strong> (we print and deliver to your doorsteps within Mainland, Lagos), 2-minute passport photos, or licensed NIN &amp; BVN services.
           </p>
         </div>
       </section>

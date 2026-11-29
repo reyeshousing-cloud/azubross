@@ -126,7 +126,7 @@ export function ContactSection({ preselectedService = '' }) {
         setStatus({
           type: 'success',
           message:
-            'Thank you. Your request has been received by Azubross Ltd and our Ikeja desk will respond promptly.',
+            'Thank you. Your request has been received by Azubross Computers Ltd and our Ikeja desk will respond promptly.',
           referenceId: response.referenceId,
         });
         setFormValues({
@@ -151,7 +151,7 @@ export function ContactSection({ preselectedService = '' }) {
   };
 
   const whatsappUrl = `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(
-    'Hello Azubross Ltd, I would like to place a printing order, book Home Service Printing in Mainland Lagos, or inquire about NIN/BVN.'
+    'Hello Azubross Computers Ltd, I would like to place a printing order, book Home Service Printing in Mainland Lagos, or inquire about NIN/BVN.'
   )}`;
 
   return (
@@ -167,9 +167,9 @@ export function ContactSection({ preselectedService = '' }) {
             </h2>
           </div>
           <p className="text-sm sm:text-base text-slate-600 max-w-md leading-relaxed">
-            Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja—open 24 hours. With{' '}
-            <strong className="font-bold text-[#050B1E]">Home Service Printing</strong>, we print and
-            deliver straight to your doorsteps within Mainland, Lagos.
+            Visit our Head Office at Mammy Market or our Onigbongbo Branch in Ikeja—open 24 hours.
+            With <strong className="font-bold text-[#050B1E]">Home Service Printing</strong>, we
+            print and deliver straight to your doorsteps within Mainland, Lagos.
           </p>
         </Reveal>
 
@@ -181,13 +181,23 @@ export function ContactSection({ preselectedService = '' }) {
                 <div className="w-10 h-10 rounded-lg border border-slate-200 bg-slate-50 text-[#050B1E] flex items-center justify-center shrink-0">
                   <MapPin className="w-4 h-4 text-[#C81E1E]" strokeWidth={1.85} />
                 </div>
-                <div>
-                  <h3 className="font-display text-sm font-semibold text-[#050B1E]">
-                    Office Location
-                  </h3>
-                  <p className="mt-1 text-sm text-slate-600 leading-relaxed">
-                    {contact.addressFull}
-                  </p>
+                <div className="space-y-3">
+                  <div>
+                    <h3 className="font-display text-sm font-semibold text-[#050B1E]">
+                      {contact.headOffice.label}
+                    </h3>
+                    <p className="mt-0.5 text-sm text-slate-600 leading-relaxed">
+                      {contact.headOffice.address}
+                    </p>
+                  </div>
+                  <div>
+                    <h3 className="font-display text-sm font-semibold text-[#050B1E]">
+                      {contact.branchOffice.label}:
+                    </h3>
+                    <p className="mt-0.5 text-sm text-slate-600 leading-relaxed">
+                      {contact.branchOffice.address}
+                    </p>
+                  </div>
                 </div>
               </div>
 

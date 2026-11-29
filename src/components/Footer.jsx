@@ -109,7 +109,24 @@ export function Footer({ onSelectService }) {
             <ul className="space-y-3.5 text-sm text-slate-400">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
-                <span>{SITE_CONFIG.contact.addressFull}</span>
+                <div className="space-y-2.5">
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-wider text-slate-200">
+                      {SITE_CONFIG.contact.headOffice.label}
+                    </p>
+                    <p className="mt-0.5 leading-relaxed">
+                      {SITE_CONFIG.contact.headOffice.address}
+                    </p>
+                  </div>
+                  <div>
+                    <p className="text-xs font-semibold uppercase tracking-wider text-slate-200">
+                      {SITE_CONFIG.contact.branchOffice.label}:
+                    </p>
+                    <p className="mt-0.5 leading-relaxed">
+                      {SITE_CONFIG.contact.branchOffice.address}
+                    </p>
+                  </div>
+                </div>
               </li>
               <li className="flex items-start gap-2.5">
                 <Phone className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
