@@ -11,60 +11,77 @@ export function HeroSection() {
       id="home"
       className="relative bg-[#050B1E] text-white overflow-hidden"
     >
-      {/* Full-bleed background photography with measured obsidian-navy contrast scrim */}
-      <div className="absolute inset-0">
+      {/* Full-bleed background photography on tablet/desktop */}
+      <div className="hidden md:block absolute inset-0">
         <SafeImage
           src={hero.image}
           alt={hero.imageAlt}
-          className="w-full h-full object-cover object-center opacity-50"
+          className="w-full h-full object-cover object-center opacity-55"
           fallbackTitle="Azubross Computers Engineering Team"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-[#050B1E]/90 via-[#050B1E]/65 to-[#050B1E]"
+          className="absolute inset-0 bg-gradient-to-b from-[#050B1E]/88 via-[#050B1E]/60 to-[#050B1E]"
         />
       </div>
 
+      {/* Subtle architectural grid backdrop on mobile */}
+      <div
+        aria-hidden="true"
+        className="md:hidden absolute inset-0 bg-architectural-grid opacity-70 pointer-events-none"
+      />
+
       {/* Main Editorial Hero Container */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-20 pb-0 md:pt-28 lg:pt-32">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-0 md:pt-28 lg:pt-32">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="animate-hero-enter text-xs font-medium tracking-[0.2em] text-slate-300 uppercase mb-5">
+          <p className="animate-hero-enter text-[11px] sm:text-xs font-medium tracking-[0.18em] text-slate-300 uppercase mb-3.5 sm:mb-5">
             Ikeja, Lagos · 24-Hour Service Desk
           </p>
 
-          <h1 className="animate-hero-enter font-display font-semibold tracking-[-0.03em] text-white text-[clamp(2.4rem,5vw,4.35rem)] leading-[1.06]">
+          <h1 className="animate-hero-enter font-display font-semibold tracking-[-0.03em] text-white text-[1.9rem] sm:text-5xl lg:text-[4.15rem] leading-[1.08]">
             {hero.headline}
             <span className="text-[#EF4444]">.</span>
           </h1>
 
-          <p className="animate-hero-delay-1 mt-6 text-base sm:text-lg md:text-[19px] text-slate-300 leading-relaxed max-w-2xl mx-auto">
+          <p className="animate-hero-delay-1 mt-4 sm:mt-6 text-sm sm:text-lg md:text-[19px] text-slate-300 leading-relaxed max-w-2xl mx-auto">
             {hero.subheadline}
           </p>
 
-          <div className="animate-hero-delay-2 mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+          {/* Compact side-by-side CTAs on mobile so they never block the hero */}
+          <div className="animate-hero-delay-2 mt-6 sm:mt-9 flex flex-row flex-wrap items-center justify-center gap-2.5 sm:gap-3.5">
             <a
               href="#services"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#C81E1E] hover:bg-[#A81818] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
+              className="inline-flex items-center justify-center gap-1.5 min-h-[42px] px-4 py-2.5 sm:px-6 sm:py-3.5 rounded-lg bg-[#C81E1E] hover:bg-[#A81818] text-white text-[13px] sm:text-sm font-semibold transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
             >
-              <span>{hero.secondaryCta}</span>
-              <ArrowRight className="w-4 h-4" />
+              <span>Explore Services</span>
+              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </a>
 
             <Link
               to="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-6 py-3.5 rounded-lg border border-white/20 bg-white/5 hover:bg-white/12 text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 backdrop-blur-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="inline-flex items-center justify-center gap-1.5 min-h-[42px] px-4 py-2.5 sm:px-6 sm:py-3.5 rounded-lg border border-white/25 bg-white/5 hover:bg-white/12 text-white text-[13px] sm:text-sm font-semibold transition-colors whitespace-nowrap shrink-0 backdrop-blur-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
-              <span>{hero.primaryCta}</span>
-              <ArrowUpRight className="w-4 h-4 text-slate-300" />
+              <span>Request a Quote</span>
+              <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-slate-300" />
             </Link>
           </div>
         </div>
 
-        {/* 2026 Architectural Hairline Strip replacing 2010 floating boxes */}
-        <div className="animate-hero-delay-3 mt-16 md:mt-24 border-t border-white/15 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/15">
+        {/* Unobstructed Mobile Hero Photography Frame */}
+        <div className="md:hidden mt-7 rounded-xl overflow-hidden border border-white/15 aspect-[16/9] bg-slate-900">
+          <SafeImage
+            src={hero.image}
+            alt={hero.imageAlt}
+            className="w-full h-full object-cover object-center"
+            fallbackTitle="Azubross Computers Engineering Team"
+          />
+        </div>
+
+        {/* Architectural Hairline Strip */}
+        <div className="animate-hero-delay-3 mt-7 md:mt-24 border-t border-white/15 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/15">
           {hero.highlights.map((item, idx) => (
-            <div key={item.id} className="py-7 md:px-7 first:md:pl-0 last:md:pr-0 text-left">
-              <div className="flex items-center gap-2.5 text-xs font-mono text-red-400 mb-2 tabular-nums">
+            <div key={item.id} className="py-5 sm:py-7 md:px-7 first:md:pl-0 last:md:pr-0 text-left">
+              <div className="flex items-center gap-2.5 text-xs font-mono text-red-400 mb-1.5 sm:mb-2 tabular-nums">
                 <span>0{idx + 1}</span>
                 <span aria-hidden="true" className="text-white/25">/</span>
                 <span className="text-slate-400 uppercase tracking-wider">Verified</span>
@@ -72,7 +89,7 @@ export function HeroSection() {
               <h2 className="font-display text-base font-semibold text-white tracking-tight">
                 {item.title}
               </h2>
-              <p className="mt-1.5 text-sm text-slate-300/90 leading-relaxed">
+              <p className="mt-1 sm:mt-1.5 text-sm text-slate-300/90 leading-relaxed">
                 {item.description}
               </p>
             </div>
