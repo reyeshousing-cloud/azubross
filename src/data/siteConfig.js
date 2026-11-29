@@ -48,9 +48,9 @@ export const SITE_CONFIG = {
   hero: {
     image: '/src/assets/images/hero_printing_identity_team_1795964037363.jpg',
     imageAlt: 'Azubross Ltd printing press and identity services team reviewing printed proofs in Lagos',
-    headline: 'Precision Printing, Express Passports & Licensed NIN/BVN Services',
+    headline: 'Your Trusted Partner for Printing & NIN/BVN',
     subheadline:
-      'From commercial printing, 2-minute passport photos, and licensed NIN & BVN enrollment to Home Service Printing—we print and deliver to your doorsteps within Mainland, Lagos.',
+      'From commercial printing and 2-minute passport photos to licensed NIN & BVN enrollment—plus Home Service Printing delivered to your doorsteps within Mainland, Lagos.',
     primaryCta: 'Request a Quote',
     secondaryCta: 'Explore Services',
     highlights: [

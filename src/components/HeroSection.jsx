@@ -11,17 +11,21 @@ export function HeroSection() {
       id="home"
       className="relative bg-[#050B1E] text-white overflow-hidden"
     >
-      {/* Full-bleed background photography on tablet/desktop */}
-      <div className="hidden md:block absolute inset-0">
+      {/* Full-bleed atmospheric background on tablet/desktop (kept subtle so headline stays crisp) */}
+      <div className="hidden md:block absolute inset-0 overflow-hidden">
         <SafeImage
           src={hero.image}
           alt={hero.imageAlt}
-          className="w-full h-full object-cover object-center opacity-55"
+          className="w-full h-full object-cover object-center opacity-25 blur-[2px] scale-[1.03]"
           fallbackTitle="Azubross Printing & Identity Studio"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-[#050B1E]/88 via-[#050B1E]/60 to-[#050B1E]"
+          className="absolute inset-0 bg-[#050B1E]/55"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-b from-[#050B1E]/95 via-[#050B1E]/75 to-[#050B1E]"
         />
       </div>
 
@@ -33,19 +37,19 @@ export function HeroSection() {
 
       {/* Main Editorial Hero Container */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-0 md:pt-28 lg:pt-32">
-        <div className="max-w-4xl mx-auto text-center">
-          <p className="animate-hero-enter text-[11px] sm:text-xs font-medium tracking-[0.18em] text-slate-300 uppercase mb-3.5 sm:mb-5">
+        <div className="max-w-3xl mx-auto text-center">
+          <p className="animate-hero-enter text-[11px] sm:text-xs font-medium tracking-[0.18em] text-slate-300 uppercase mb-4 sm:mb-5">
             Ikeja, Lagos · 24-Hour Print &amp; Identity Desk
           </p>
 
-          <h1 className="animate-hero-enter font-display font-semibold tracking-[-0.03em] text-white text-[1.9rem] sm:text-5xl lg:text-[4.15rem] leading-[1.08]">
+          <h1 className="animate-hero-enter font-display font-semibold tracking-[-0.025em] text-white text-[1.9rem] sm:text-5xl lg:text-[3.85rem] leading-[1.12]">
             {hero.headline}
             <span className="text-[#EF4444]">.</span>
           </h1>
 
-          <p className="animate-hero-delay-1 mt-4 sm:mt-6 text-sm sm:text-lg md:text-[19px] text-slate-300 leading-relaxed max-w-2xl mx-auto">
-            From commercial printing, 2-minute passport photos, and licensed NIN &amp; BVN enrollment to{' '}
-            <strong className="font-bold text-white">Home Service Printing</strong>—we print and deliver to your doorsteps within Mainland, Lagos.
+          <p className="animate-hero-delay-1 mt-5 sm:mt-6 text-sm sm:text-lg md:text-[18.5px] text-slate-300 leading-relaxed max-w-2xl mx-auto">
+            From commercial printing and 2-minute passport photos to licensed NIN &amp; BVN enrollment—plus{' '}
+            <strong className="font-bold text-white">Home Service Printing</strong> delivered to your doorsteps within Mainland, Lagos.
           </p>
 
           {/* Compact side-by-side CTAs on mobile so they never block the hero */}
