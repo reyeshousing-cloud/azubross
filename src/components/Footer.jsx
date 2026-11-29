@@ -1,0 +1,142 @@
+import { Link } from 'react-router-dom';
+import { Phone, Mail, MapPin, Linkedin, Twitter, Instagram } from 'lucide-react';
+import { SITE_CONFIG } from '../data/siteConfig';
+
+const SOCIAL_ICONS = {
+  linkedin: Linkedin,
+  twitter: Twitter,
+  instagram: Instagram,
+};
+
+export function Footer({ onSelectService }) {
+  const currentYear = new Date().getFullYear();
+
+  return (
+    <footer className="bg-[#041242] text-blue-100 border-t border-white/15">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+          {/* Company Info */}
+          <div className="lg:col-span-4 space-y-4">
+            <Link
+              to="/"
+              className="inline-flex items-center gap-2.5 text-white font-display font-bold text-xl tracking-tight"
+            >
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M16 4L27 26H21.5L16 14.5L10.5 26H5L16 4Z" fill="#FFFFFF" />
+                <path
+                  d="M3.5 21.5C10.5 16.5 20.5 14.5 28.5 16.5C21.5 18 12.5 20.5 4.5 25L3.5 21.5Z"
+                  fill="#EF4444"
+                />
+              </svg>
+              <span>{SITE_CONFIG.companyName}</span>
+            </Link>
+
+            <p className="text-sm text-blue-200/80 leading-relaxed max-w-sm">
+              {SITE_CONFIG.description}
+            </p>
+
+            <div className="flex items-center gap-3 pt-2">
+              {SITE_CONFIG.socials.map((social) => {
+                const Icon = SOCIAL_ICONS[social.icon];
+                return (
+                  <a
+                    key={social.name}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={social.name}
+                    className="w-9 h-9 rounded-lg border border-white/15 bg-white/5 flex items-center justify-center text-blue-200 hover:text-white hover:border-red-400/60 hover:bg-white/10 transition-colors"
+                  >
+                    <Icon className="w-4 h-4" strokeWidth={1.85} />
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Quick Navigation */}
+          <div className="lg:col-span-2">
+            <h3 className="font-display text-sm font-semibold text-white tracking-tight mb-4">
+              Pages
+            </h3>
+            <ul className="space-y-2.5 text-sm">
+              {SITE_CONFIG.navigation.map((item) => (
+                <li key={item.id}>
+                  <Link
+                    to={item.path}
+                    className="text-blue-200/80 hover:text-white transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Our Services */}
+          <div className="lg:col-span-3">
+            <h3 className="font-display text-sm font-semibold text-white tracking-tight mb-4">
+              Our Services
+            </h3>
+            <ul className="space-y-2.5 text-sm">
+              {SITE_CONFIG.services.map((service) => (
+                <li key={service.id}>
+                  <button
+                    type="button"
+                    onClick={() => onSelectService(service)}
+                    className="text-left text-blue-200/80 hover:text-white transition-colors cursor-pointer"
+                  >
+                    {service.title}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Contact Information */}
+          <div className="lg:col-span-3">
+            <h3 className="font-display text-sm font-semibold text-white tracking-tight mb-4">
+              Contact Details
+            </h3>
+            <ul className="space-y-3.5 text-sm text-blue-200/80">
+              <li className="flex items-start gap-2.5">
+                <MapPin className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+                <span>{SITE_CONFIG.contact.addressFull}</span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Phone className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+                <div className="flex flex-col space-y-1 tabular-nums">
+                  <a href={SITE_CONFIG.contact.phoneHref} className="hover:text-white transition-colors">
+                    {SITE_CONFIG.contact.phoneDisplay}
+                  </a>
+                  <a
+                    href={SITE_CONFIG.contact.secondaryPhoneHref}
+                    className="hover:text-white transition-colors"
+                  >
+                    {SITE_CONFIG.contact.secondaryPhoneDisplay}
+                  </a>
+                </div>
+              </li>
+              <li>
+                <a
+                  href={`mailto:${SITE_CONFIG.contact.email}`}
+                  className="inline-flex items-center gap-2.5 hover:text-white transition-colors"
+                >
+                  <Mail className="w-4 h-4 text-red-400 shrink-0" />
+                  <span>{SITE_CONFIG.contact.email}</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-12 pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-200/65">
+          <p>
+            &copy; {currentYear} {SITE_CONFIG.companyName}. All rights reserved.
+          </p>
+          <p>{SITE_CONFIG.contact.serviceHoursSummary}</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
