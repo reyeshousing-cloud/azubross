@@ -67,7 +67,7 @@ const SERVICE_OPTIONS = [
   'Home Service Request (T&C Apply)',
 ];
 
-export function ContactSection({ preselectedService = '', hideHeading = false }) {
+export function ContactSection({ preselectedService = '' }) {
   const { contact } = SITE_CONFIG;
 
   const [formValues, setFormValues] = useState({
@@ -157,32 +157,32 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
   )}`;
 
   return (
-    <section id="contact" className="bg-[#F2F7FF] py-16 md:py-24">
+    <section id="contact" className="bg-[#F8FAFC] py-20 md:py-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        {!hideHeading && (
-          <Reveal className="max-w-2xl mb-12">
-            <p className="text-xs font-semibold tracking-[0.16em] text-[#D61C1C] mb-3">
+        <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div className="max-w-2xl">
+            <p className="text-xs font-semibold tracking-[0.16em] text-[#C81E1E] mb-3">
               CONTACT US
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#061A5C]">
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] text-[#050B1E]">
               Visit Our Ikeja Centre or Request a Service
             </h2>
-            <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
-              Walk into Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, or reach our 24-hour desk for computer services, NIN/BVN enrollment, printing, and POS inquiries.
-            </p>
-          </Reveal>
-        )}
+          </div>
+          <p className="text-sm sm:text-base text-slate-600 max-w-md leading-relaxed">
+            Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja—open 24 hours daily for walk-ins, home service, and business support.
+          </p>
+        </Reveal>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          {/* Left Column: Business Info */}
-          <Reveal className="lg:col-span-5 space-y-6">
-            <div className="bg-white rounded-xl border border-blue-100 p-7 space-y-6">
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-lg bg-[#061A5C] text-red-400 flex items-center justify-center shrink-0">
-                  <MapPin className="w-5 h-5" strokeWidth={1.85} />
+        <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+          {/* Left Column: Hairline Architectural Details Card */}
+          <Reveal className="lg:col-span-5">
+            <div className="bg-white rounded-xl border border-slate-200 divide-y divide-slate-200 overflow-hidden">
+              <div className="p-6 flex items-start gap-4">
+                <div className="w-10 h-10 rounded-lg border border-slate-200 bg-slate-50 text-[#050B1E] flex items-center justify-center shrink-0">
+                  <MapPin className="w-4 h-4 text-[#C81E1E]" strokeWidth={1.85} />
                 </div>
                 <div>
-                  <h3 className="font-display text-sm font-semibold text-[#061A5C]">
+                  <h3 className="font-display text-sm font-semibold text-[#050B1E]">
                     Office Location
                   </h3>
                   <p className="mt-1 text-sm text-slate-600 leading-relaxed">
@@ -191,24 +191,24 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 pt-5 border-t border-slate-100">
-                <div className="w-10 h-10 rounded-lg bg-[#061A5C] text-red-400 flex items-center justify-center shrink-0">
-                  <Phone className="w-5 h-5" strokeWidth={1.85} />
+              <div className="p-6 flex items-start gap-4">
+                <div className="w-10 h-10 rounded-lg border border-slate-200 bg-slate-50 text-[#050B1E] flex items-center justify-center shrink-0">
+                  <Phone className="w-4 h-4 text-[#C81E1E]" strokeWidth={1.85} />
                 </div>
                 <div>
-                  <h3 className="font-display text-sm font-semibold text-[#061A5C]">
+                  <h3 className="font-display text-sm font-semibold text-[#050B1E]">
                     Phone Lines
                   </h3>
                   <div className="mt-1 flex flex-col space-y-1 tabular-nums">
                     <a
                       href={contact.phoneHref}
-                      className="text-sm font-medium text-[#0F35A3] hover:text-[#D61C1C] transition-colors"
+                      className="text-sm font-medium text-[#0A1B4D] hover:text-[#C81E1E] transition-colors"
                     >
                       {contact.phoneDisplay} (Primary / WhatsApp)
                     </a>
                     <a
                       href={contact.secondaryPhoneHref}
-                      className="text-sm font-medium text-[#0F35A3] hover:text-[#D61C1C] transition-colors"
+                      className="text-sm font-medium text-[#0A1B4D] hover:text-[#C81E1E] transition-colors"
                     >
                       {contact.secondaryPhoneDisplay}
                     </a>
@@ -216,29 +216,29 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 pt-5 border-t border-slate-100">
-                <div className="w-10 h-10 rounded-lg bg-[#061A5C] text-red-400 flex items-center justify-center shrink-0">
-                  <Mail className="w-5 h-5" strokeWidth={1.85} />
+              <div className="p-6 flex items-start gap-4">
+                <div className="w-10 h-10 rounded-lg border border-slate-200 bg-slate-50 text-[#050B1E] flex items-center justify-center shrink-0">
+                  <Mail className="w-4 h-4 text-[#C81E1E]" strokeWidth={1.85} />
                 </div>
                 <div>
-                  <h3 className="font-display text-sm font-semibold text-[#061A5C]">
+                  <h3 className="font-display text-sm font-semibold text-[#050B1E]">
                     Email Address
                   </h3>
                   <a
                     href={`mailto:${contact.email}`}
-                    className="mt-1 inline-block text-sm font-medium text-[#0F35A3] hover:text-[#D61C1C] transition-colors"
+                    className="mt-1 inline-block text-sm font-medium text-[#0A1B4D] hover:text-[#C81E1E] transition-colors"
                   >
                     {contact.email}
                   </a>
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 pt-5 border-t border-slate-100">
-                <div className="w-10 h-10 rounded-lg bg-[#061A5C] text-red-400 flex items-center justify-center shrink-0">
-                  <Clock className="w-5 h-5" strokeWidth={1.85} />
+              <div className="p-6 flex items-start gap-4">
+                <div className="w-10 h-10 rounded-lg border border-slate-200 bg-slate-50 text-[#050B1E] flex items-center justify-center shrink-0">
+                  <Clock className="w-4 h-4 text-[#C81E1E]" strokeWidth={1.85} />
                 </div>
                 <div className="flex-1">
-                  <h3 className="font-display text-sm font-semibold text-[#061A5C]">
+                  <h3 className="font-display text-sm font-semibold text-[#050B1E]">
                     Service Hours &amp; Availability
                   </h3>
                   <dl className="mt-2 space-y-1.5 text-sm">
@@ -254,12 +254,12 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                 </div>
               </div>
 
-              <div className="pt-5 border-t border-slate-100">
+              <div className="p-6 bg-slate-50/70">
                 <a
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-lg bg-[#D61C1C] hover:bg-[#B91C1C] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                  className="w-full inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-lg bg-[#C81E1E] hover:bg-[#A81818] text-white text-sm font-semibold transition-colors whitespace-nowrap"
                 >
                   <MessageCircle className="w-4 h-4" />
                   <span>Chat on WhatsApp ({contact.phoneDisplay})</span>
@@ -269,11 +269,11 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
           </Reveal>
 
           {/* Right Column: Validated Contact Form */}
-          <Reveal delay={100} className="lg:col-span-7">
+          <Reveal delay={80} className="lg:col-span-7">
             <form
               onSubmit={handleSubmit}
               noValidate
-              className="bg-white rounded-xl border border-blue-100 p-7 sm:p-9 space-y-6"
+              className="bg-white rounded-xl border border-slate-200 p-7 sm:p-9 space-y-6"
             >
               {status.type === 'success' && (
                 <div
@@ -298,7 +298,7 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                   role="alert"
                   className="rounded-lg bg-red-50 border border-red-200 p-4 flex items-start gap-3 text-red-900"
                 >
-                  <AlertCircle className="w-5 h-5 text-[#D61C1C] shrink-0 mt-0.5" />
+                  <AlertCircle className="w-5 h-5 text-[#C81E1E] shrink-0 mt-0.5" />
                   <p className="text-sm font-medium">{status.message}</p>
                 </div>
               )}
@@ -307,7 +307,7 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                 <div>
                   <label
                     htmlFor="fullName"
-                    className="block text-sm font-medium text-slate-800 mb-2"
+                    className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2"
                   >
                     Full Name
                   </label>
@@ -320,21 +320,21 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                     onChange={handleChange}
                     placeholder="e.g. Chinedu Okafor"
                     aria-invalid={Boolean(errors.fullName)}
-                    className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 bg-white focus:outline-none focus:ring-2 transition-colors ${
+                    className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 bg-slate-50/70 focus:bg-white focus:outline-none focus:ring-2 transition-colors ${
                       errors.fullName
-                        ? 'border-red-400 focus:ring-red-200'
-                        : 'border-slate-300 focus:border-[#061A5C] focus:ring-blue-100'
+                        ? 'border-red-400 focus:ring-red-100'
+                        : 'border-slate-200 focus:border-[#050B1E] focus:ring-slate-200'
                     }`}
                   />
                   {errors.fullName && (
-                    <p className="mt-1.5 text-xs text-[#D61C1C]">{errors.fullName}</p>
+                    <p className="mt-1.5 text-xs text-[#C81E1E]">{errors.fullName}</p>
                   )}
                 </div>
 
                 <div>
                   <label
                     htmlFor="email"
-                    className="block text-sm font-medium text-slate-800 mb-2"
+                    className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2"
                   >
                     Email Address
                   </label>
@@ -347,14 +347,14 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                     onChange={handleChange}
                     placeholder="name@email.com"
                     aria-invalid={Boolean(errors.email)}
-                    className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 bg-white focus:outline-none focus:ring-2 transition-colors ${
+                    className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 bg-slate-50/70 focus:bg-white focus:outline-none focus:ring-2 transition-colors ${
                       errors.email
-                        ? 'border-red-400 focus:ring-red-200'
-                        : 'border-slate-300 focus:border-[#061A5C] focus:ring-blue-100'
+                        ? 'border-red-400 focus:ring-red-100'
+                        : 'border-slate-200 focus:border-[#050B1E] focus:ring-slate-200'
                     }`}
                   />
                   {errors.email && (
-                    <p className="mt-1.5 text-xs text-[#D61C1C]">{errors.email}</p>
+                    <p className="mt-1.5 text-xs text-[#C81E1E]">{errors.email}</p>
                   )}
                 </div>
               </div>
@@ -363,7 +363,7 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                 <div>
                   <label
                     htmlFor="phone"
-                    className="block text-sm font-medium text-slate-800 mb-2"
+                    className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2"
                   >
                     Phone Number
                   </label>
@@ -376,21 +376,21 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                     onChange={handleChange}
                     placeholder="+234 800 000 0000"
                     aria-invalid={Boolean(errors.phone)}
-                    className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 bg-white focus:outline-none focus:ring-2 transition-colors tabular-nums ${
+                    className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 bg-slate-50/70 focus:bg-white focus:outline-none focus:ring-2 transition-colors tabular-nums ${
                       errors.phone
-                        ? 'border-red-400 focus:ring-red-200'
-                        : 'border-slate-300 focus:border-[#061A5C] focus:ring-blue-100'
+                        ? 'border-red-400 focus:ring-red-100'
+                        : 'border-slate-200 focus:border-[#050B1E] focus:ring-slate-200'
                     }`}
                   />
                   {errors.phone && (
-                    <p className="mt-1.5 text-xs text-[#D61C1C]">{errors.phone}</p>
+                    <p className="mt-1.5 text-xs text-[#C81E1E]">{errors.phone}</p>
                   )}
                 </div>
 
                 <div>
                   <label
                     htmlFor="service"
-                    className="block text-sm font-medium text-slate-800 mb-2"
+                    className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2"
                   >
                     Service Required
                   </label>
@@ -400,10 +400,10 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                     value={formValues.service}
                     onChange={handleChange}
                     aria-invalid={Boolean(errors.service)}
-                    className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 bg-white focus:outline-none focus:ring-2 transition-colors ${
+                    className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 bg-slate-50/70 focus:bg-white focus:outline-none focus:ring-2 transition-colors ${
                       errors.service
-                        ? 'border-red-400 focus:ring-red-200'
-                        : 'border-slate-300 focus:border-[#061A5C] focus:ring-blue-100'
+                        ? 'border-red-400 focus:ring-red-100'
+                        : 'border-slate-200 focus:border-[#050B1E] focus:ring-slate-200'
                     }`}
                   >
                     <option value="">Select a service</option>
@@ -414,7 +414,7 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                     ))}
                   </select>
                   {errors.service && (
-                    <p className="mt-1.5 text-xs text-[#D61C1C]">{errors.service}</p>
+                    <p className="mt-1.5 text-xs text-[#C81E1E]">{errors.service}</p>
                   )}
                 </div>
               </div>
@@ -422,7 +422,7 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
               <div>
                 <label
                   htmlFor="message"
-                  className="block text-sm font-medium text-slate-800 mb-2"
+                  className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2"
                 >
                   Message
                 </label>
@@ -434,14 +434,14 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                   onChange={handleChange}
                   placeholder="Describe your computer issue, NIN/BVN update, printing order, or home service request..."
                   aria-invalid={Boolean(errors.message)}
-                  className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 bg-white focus:outline-none focus:ring-2 transition-colors resize-y ${
+                  className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 bg-slate-50/70 focus:bg-white focus:outline-none focus:ring-2 transition-colors resize-y ${
                     errors.message
-                      ? 'border-red-400 focus:ring-red-200'
-                      : 'border-slate-300 focus:border-[#061A5C] focus:ring-blue-100'
+                      ? 'border-red-400 focus:ring-red-100'
+                      : 'border-slate-200 focus:border-[#050B1E] focus:ring-slate-200'
                   }`}
                 />
                 {errors.message && (
-                  <p className="mt-1.5 text-xs text-[#D61C1C]">{errors.message}</p>
+                  <p className="mt-1.5 text-xs text-[#C81E1E]">{errors.message}</p>
                 )}
               </div>
 
@@ -453,7 +453,7 @@ export function ContactSection({ preselectedService = '', hideHeading = false })
                 <button
                   type="submit"
                   disabled={status.type === 'submitting'}
-                  className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#061A5C] hover:bg-[#0A2580] disabled:bg-slate-400 text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D61C1C]"
+                  className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#050B1E] hover:bg-[#0A1B4D] disabled:bg-slate-400 text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C81E1E]"
                 >
                   <Send className="w-4 h-4 text-red-400" />
                   <span>

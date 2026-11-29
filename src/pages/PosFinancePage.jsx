@@ -15,29 +15,28 @@ export function PosFinancePage() {
 
   return (
     <div className="bg-white">
-      {/* Subpage Header */}
-      <section className="bg-[#061A5C] text-white py-14 md:py-20 border-b border-blue-900">
+      <section className="bg-[#050B1E] bg-architectural-grid text-white py-14 md:py-20 border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <Link
             to="/"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-blue-200 hover:text-white transition-colors mb-6"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-300 hover:text-white transition-colors mb-6"
           >
             <ArrowLeft className="w-4 h-4 text-red-400" />
             <span>Back to Home</span>
           </Link>
 
-          <p className="text-xs font-semibold tracking-[0.16em] text-red-400 mb-3">
-            AZUBROSS FINANCIAL SERVICES
+          <p className="font-mono text-xs text-red-400 tracking-wider uppercase mb-3">
+            Azubross Financial Services
           </p>
-          <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-white max-w-3xl">
+          <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-[-0.03em] text-white max-w-3xl">
             24-Hour POS &amp; Daily Contribution Desk
           </h1>
-          <p className="mt-4 text-base sm:text-lg text-blue-100 max-w-2xl leading-relaxed">
+          <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
             {posFinance.subtitle}
           </p>
 
-          <div className="mt-6 flex items-center gap-3 text-sm font-medium text-blue-200">
-            <span>Cards Accepted:</span>
+          <div className="mt-5 flex items-center gap-3 text-sm font-medium text-slate-300">
+            <span>Cards Supported:</span>
             <span className="text-white font-semibold">
               {posFinance.cardsSupported.join(' · ')}
             </span>
@@ -47,7 +46,7 @@ export function PosFinancePage() {
             <button
               type="button"
               onClick={() => requestService('POS & Daily Contribution Services')}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-[#D61C1C] hover:bg-[#B91C1C] text-white text-sm font-semibold transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-[#C81E1E] hover:bg-[#A81818] text-white text-sm font-semibold transition-colors cursor-pointer"
             >
               <span>Inquire About Daily Contribution</span>
               <ArrowRight className="w-4 h-4" />
@@ -56,21 +55,23 @@ export function PosFinancePage() {
         </div>
       </section>
 
-      {/* Offerings Grid */}
-      <section className="bg-[#F2F7FF] py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-7">
+      <section className="bg-[#F8FAFC] py-16 md:py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
           {posFinance.offerings.map((item, index) => {
             const Icon = OFFERING_ICONS[index] || CreditCard;
             return (
               <article
                 key={item.title}
-                className="bg-white rounded-xl border border-blue-100 p-7 flex flex-col justify-between"
+                className="bg-white rounded-xl border border-slate-200 p-7 flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-12 h-12 rounded-lg bg-[#061A5C] text-red-400 flex items-center justify-center mb-6">
-                    <Icon className="w-5 h-5" strokeWidth={1.85} />
+                  <div className="flex items-center justify-between mb-6">
+                    <span className="font-mono text-xs text-[#C81E1E] tabular-nums">
+                      0{index + 1}
+                    </span>
+                    <Icon className="w-5 h-5 text-[#0A1B4D]" strokeWidth={1.65} />
                   </div>
-                  <h2 className="font-display text-xl font-bold text-[#061A5C]">
+                  <h2 className="font-display text-xl font-semibold text-[#050B1E]">
                     {item.title}
                   </h2>
                   <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
@@ -82,7 +83,7 @@ export function PosFinancePage() {
                   <button
                     type="button"
                     onClick={() => requestService('POS & Daily Contribution Services')}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#D61C1C] hover:text-[#B91C1C] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#C81E1E] hover:text-[#A81818] transition-colors cursor-pointer"
                   >
                     <span>Speak With Our Desk</span>
                     <ArrowRight className="w-4 h-4" />

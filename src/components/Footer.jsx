@@ -12,8 +12,8 @@ export function Footer({ onSelectService }) {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#041242] text-blue-100 border-t border-white/15">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+    <footer className="bg-[#050B1E] text-slate-300 border-t border-white/10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Company Info */}
           <div className="lg:col-span-4 space-y-4">
@@ -31,11 +31,11 @@ export function Footer({ onSelectService }) {
               <span>{SITE_CONFIG.companyName}</span>
             </Link>
 
-            <p className="text-sm text-blue-200/80 leading-relaxed max-w-sm">
+            <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
               {SITE_CONFIG.description}
             </p>
 
-            <div className="flex items-center gap-3 pt-2">
+            <div className="flex items-center gap-2.5 pt-2">
               {SITE_CONFIG.socials.map((social) => {
                 const Icon = SOCIAL_ICONS[social.icon];
                 return (
@@ -45,9 +45,9 @@ export function Footer({ onSelectService }) {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={social.name}
-                    className="w-9 h-9 rounded-lg border border-white/15 bg-white/5 flex items-center justify-center text-blue-200 hover:text-white hover:border-red-400/60 hover:bg-white/10 transition-colors"
+                    className="w-8 h-8 rounded-md border border-white/15 bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:border-white/30 transition-colors"
                   >
-                    <Icon className="w-4 h-4" strokeWidth={1.85} />
+                    <Icon className="w-3.5 h-3.5" strokeWidth={1.85} />
                   </a>
                 );
               })}
@@ -56,7 +56,7 @@ export function Footer({ onSelectService }) {
 
           {/* Quick Navigation */}
           <div className="lg:col-span-2">
-            <h3 className="font-display text-sm font-semibold text-white tracking-tight mb-4">
+            <h3 className="font-display text-xs font-semibold uppercase tracking-wider text-slate-200 mb-4">
               Pages
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -64,7 +64,7 @@ export function Footer({ onSelectService }) {
                 <li key={item.id}>
                   <Link
                     to={item.path}
-                    className="text-blue-200/80 hover:text-white transition-colors"
+                    className="text-slate-400 hover:text-white transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -75,8 +75,8 @@ export function Footer({ onSelectService }) {
 
           {/* Our Services */}
           <div className="lg:col-span-3">
-            <h3 className="font-display text-sm font-semibold text-white tracking-tight mb-4">
-              Our Services
+            <h3 className="font-display text-xs font-semibold uppercase tracking-wider text-slate-200 mb-4">
+              Services
             </h3>
             <ul className="space-y-2.5 text-sm">
               {SITE_CONFIG.services.map((service) => (
@@ -84,7 +84,7 @@ export function Footer({ onSelectService }) {
                   <button
                     type="button"
                     onClick={() => onSelectService(service)}
-                    className="text-left text-blue-200/80 hover:text-white transition-colors cursor-pointer"
+                    className="text-left text-slate-400 hover:text-white transition-colors cursor-pointer"
                   >
                     {service.title}
                   </button>
@@ -95,10 +95,10 @@ export function Footer({ onSelectService }) {
 
           {/* Contact Information */}
           <div className="lg:col-span-3">
-            <h3 className="font-display text-sm font-semibold text-white tracking-tight mb-4">
-              Contact Details
+            <h3 className="font-display text-xs font-semibold uppercase tracking-wider text-slate-200 mb-4">
+              Contact
             </h3>
-            <ul className="space-y-3.5 text-sm text-blue-200/80">
+            <ul className="space-y-3.5 text-sm text-slate-400">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
                 <span>{SITE_CONFIG.contact.addressFull}</span>
@@ -130,7 +130,7 @@ export function Footer({ onSelectService }) {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-200/65">
+        <div className="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>
             &copy; {currentYear} {SITE_CONFIG.companyName}. All rights reserved.
           </p>

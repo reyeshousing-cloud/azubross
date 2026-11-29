@@ -1,13 +1,7 @@
 import { Link } from 'react-router-dom';
-import { Zap, Headset, ShieldCheck, ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { SafeImage } from './SafeImage';
-
-const HIGHLIGHT_ICONS = {
-  zap: Zap,
-  headset: Headset,
-  checkShield: ShieldCheck,
-};
 
 export function HeroSection() {
   const { hero } = SITE_CONFIG;
@@ -15,38 +9,42 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative bg-[#041242] text-white overflow-hidden"
+      className="relative bg-[#050B1E] text-white overflow-hidden"
     >
-      {/* Full-bleed background photography with measured royal navy contrast scrim */}
+      {/* Full-bleed background photography with measured obsidian-navy contrast scrim */}
       <div className="absolute inset-0">
         <SafeImage
           src={hero.image}
           alt={hero.imageAlt}
-          className="w-full h-full object-cover object-center"
+          className="w-full h-full object-cover object-center opacity-50"
           fallbackTitle="Azubross Computers Engineering Team"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-[#041242]/88 via-[#061A5C]/78 to-[#041242]/95"
+          className="absolute inset-0 bg-gradient-to-b from-[#050B1E]/90 via-[#050B1E]/65 to-[#050B1E]"
         />
       </div>
 
-      {/* Centered Hero Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-20 pb-14 md:pt-28 md:pb-20 lg:pt-32 lg:pb-24 flex flex-col items-center text-center">
-        <div className="max-w-3xl mx-auto">
-          <h1 className="animate-hero-enter font-display font-bold tracking-tight text-white text-[clamp(2.25rem,4.5vw,3.85rem)] leading-[1.1]">
+      {/* Main Editorial Hero Container */}
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-20 pb-0 md:pt-28 lg:pt-32">
+        <div className="max-w-4xl mx-auto text-center">
+          <p className="animate-hero-enter text-xs font-medium tracking-[0.2em] text-slate-300 uppercase mb-5">
+            Ikeja, Lagos · 24-Hour Service Desk
+          </p>
+
+          <h1 className="animate-hero-enter font-display font-semibold tracking-[-0.03em] text-white text-[clamp(2.4rem,5vw,4.35rem)] leading-[1.06]">
             {hero.headline}
             <span className="text-[#EF4444]">.</span>
           </h1>
 
-          <p className="animate-hero-delay-1 mt-6 text-base sm:text-lg md:text-xl text-blue-100 leading-relaxed max-w-2xl mx-auto">
+          <p className="animate-hero-delay-1 mt-6 text-base sm:text-lg md:text-[19px] text-slate-300 leading-relaxed max-w-2xl mx-auto">
             {hero.subheadline}
           </p>
 
-          <div className="animate-hero-delay-2 mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="animate-hero-delay-2 mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5">
             <a
               href="#services"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#D61C1C] hover:bg-[#B91C1C] active:bg-[#991B1B] text-white text-sm sm:text-base font-semibold transition-all shadow-lg shadow-blue-950/50 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#C81E1E] hover:bg-[#A81818] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-400"
             >
               <span>{hero.secondaryCta}</span>
               <ArrowRight className="w-4 h-4" />
@@ -54,36 +52,31 @@ export function HeroSection() {
 
             <Link
               to="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 rounded-lg border border-white/30 bg-white/10 hover:bg-white/20 text-white text-sm sm:text-base font-semibold transition-all whitespace-nowrap shrink-0 backdrop-blur-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-6 py-3.5 rounded-lg border border-white/20 bg-white/5 hover:bg-white/12 text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 backdrop-blur-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
-              {hero.primaryCta}
+              <span>{hero.primaryCta}</span>
+              <ArrowUpRight className="w-4 h-4 text-slate-300" />
             </Link>
           </div>
         </div>
 
-        {/* 3 Service Highlights Band */}
-        <div className="animate-hero-delay-3 w-full max-w-5xl mx-auto mt-14 md:mt-20 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 text-left">
-          {hero.highlights.map((item) => {
-            const Icon = HIGHLIGHT_ICONS[item.icon] || Zap;
-            return (
-              <div
-                key={item.id}
-                className="group rounded-xl bg-[#061A5C]/85 backdrop-blur-md border border-blue-300/20 hover:border-red-400/50 px-5 py-5 transition-all duration-200 flex items-start gap-4"
-              >
-                <div className="w-11 h-11 rounded-lg bg-[#D61C1C]/20 border border-red-400/35 flex items-center justify-center shrink-0 group-hover:bg-[#D61C1C]/30 transition-colors">
-                  <Icon className="w-5 h-5 text-red-400" strokeWidth={1.85} />
-                </div>
-                <div>
-                  <h2 className="font-display text-base font-semibold text-white tracking-tight">
-                    {item.title}
-                  </h2>
-                  <p className="mt-1 text-sm text-blue-100/85 leading-relaxed">
-                    {item.description}
-                  </p>
-                </div>
+        {/* 2026 Architectural Hairline Strip replacing 2010 floating boxes */}
+        <div className="animate-hero-delay-3 mt-16 md:mt-24 border-t border-white/15 grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/15">
+          {hero.highlights.map((item, idx) => (
+            <div key={item.id} className="py-7 md:px-7 first:md:pl-0 last:md:pr-0 text-left">
+              <div className="flex items-center gap-2.5 text-xs font-mono text-red-400 mb-2 tabular-nums">
+                <span>0{idx + 1}</span>
+                <span aria-hidden="true" className="text-white/25">/</span>
+                <span className="text-slate-400 uppercase tracking-wider">Verified</span>
               </div>
-            );
-          })}
+              <h2 className="font-display text-base font-semibold text-white tracking-tight">
+                {item.title}
+              </h2>
+              <p className="mt-1.5 text-sm text-slate-300/90 leading-relaxed">
+                {item.description}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </section>

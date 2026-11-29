@@ -1,4 +1,4 @@
-import { Phone, MapPin, Linkedin, Twitter, Instagram } from 'lucide-react';
+import { Phone, MapPin, Clock, Linkedin, Twitter, Instagram } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 
 const SOCIAL_ICONS = {
@@ -11,24 +11,32 @@ export function TopInfoBar() {
   const { contact, socials } = SITE_CONFIG;
 
   return (
-    <div className="hidden lg:block bg-[#041242] border-b border-white/10 text-blue-200/80 text-xs">
-      <div className="max-w-7xl mx-auto px-6 h-9 flex items-center justify-between gap-6">
+    <div className="hidden lg:block bg-[#050B1E] border-b border-white/10 text-slate-300 text-[11.5px] tracking-wide">
+      <div className="max-w-7xl mx-auto px-6 h-8 flex items-center justify-between gap-6">
         <div className="flex items-center gap-6">
-          <a
-            href={contact.phoneHref}
-            className="inline-flex items-center gap-2 hover:text-white transition-colors tabular-nums whitespace-nowrap shrink-0"
-          >
-            <Phone className="w-3.5 h-3.5 text-blue-300/80" strokeWidth={1.85} />
-            <span>{contact.phoneDisplay}</span>
-          </a>
+          <div className="inline-flex items-center gap-2 whitespace-nowrap shrink-0 tabular-nums">
+            <Phone className="w-3 h-3 text-red-400" strokeWidth={2} />
+            <a href={contact.phoneHref} className="hover:text-white transition-colors">
+              {contact.phoneDisplay}
+            </a>
+            <span aria-hidden="true" className="text-slate-600">/</span>
+            <a href={contact.secondaryPhoneHref} className="hover:text-white transition-colors">
+              {contact.secondaryPhoneDisplay}
+            </a>
+          </div>
 
-          <span className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0">
-            <MapPin className="w-3.5 h-3.5 text-blue-300/80 shrink-0" strokeWidth={1.85} />
-            <span>{contact.locationShort}</span>
+          <span className="inline-flex items-center gap-1.5 text-slate-400 whitespace-nowrap shrink-0">
+            <MapPin className="w-3 h-3 text-red-400 shrink-0" strokeWidth={2} />
+            <span>{contact.addressFull}</span>
+          </span>
+
+          <span className="inline-flex items-center gap-1.5 text-slate-200 font-medium whitespace-nowrap shrink-0">
+            <Clock className="w-3 h-3 text-red-400 shrink-0" strokeWidth={2} />
+            <span>24-Hour Services</span>
           </span>
         </div>
 
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="flex items-center gap-2.5 shrink-0">
           {socials.map((social) => {
             const Icon = SOCIAL_ICONS[social.icon];
             return (
@@ -38,9 +46,9 @@ export function TopInfoBar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={social.name}
-                className="w-6 h-6 rounded flex items-center justify-center text-blue-200/70 hover:text-white hover:bg-white/10 transition-colors"
+                className="w-5 h-5 rounded flex items-center justify-center text-slate-400 hover:text-white transition-colors"
               >
-                <Icon className="w-3.5 h-3.5" strokeWidth={1.85} />
+                <Icon className="w-3 h-3" strokeWidth={1.85} />
               </a>
             );
           })}
