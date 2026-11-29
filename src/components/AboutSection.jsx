@@ -4,10 +4,24 @@ import { Reveal } from './Reveal';
 import { SafeImage } from './SafeImage';
 
 const HIGHLIGHTS = [
-  'Component-level laptop & desktop diagnostics',
-  'Genuine spare parts & practical computer training',
-  'Licensed NIMC NIN & BVN enrollment & updates',
-  '24-hour walk-in & home service availability',
+  {
+    id: 'press',
+    text: 'Commercial printing: flex banners, plastic IDs, wedding cards, calendars & receipts',
+  },
+  {
+    id: 'home-printing',
+    prefix: '',
+    boldText: 'Home Service Printing',
+    suffix: ' — we print and deliver to your doorsteps within Mainland, Lagos',
+  },
+  {
+    id: 'passport',
+    text: '2-minute express passport studio (4 copies ₦750 · 8 copies ₦1,000)',
+  },
+  {
+    id: 'nin-bvn',
+    text: 'Licensed NIMC NIN & BVN enrollment, plus Name, DOB, Phone, Sex & Address updates',
+  },
 ];
 
 export function AboutSection() {
@@ -29,20 +43,32 @@ export function AboutSection() {
               {about.description}
             </p>
             <p className="mt-4 text-base text-slate-500 leading-relaxed max-w-xl">
-              {about.secondaryNote}
+              Need prints without leaving your home or office? Through our{' '}
+              <strong className="font-bold text-[#050B1E]">Home Service Printing</strong> desk, we
+              print and deliver directly to your doorsteps within Mainland, Lagos—24 hours a day.
             </p>
 
             {/* Clean Architectural Hairline List */}
             <ul className="mt-8 border-t border-slate-200 divide-y divide-slate-200">
               {HIGHLIGHTS.map((point, index) => (
                 <li
-                  key={point}
+                  key={point.id}
                   className="py-3.5 flex items-center gap-4 text-sm font-medium text-slate-800"
                 >
                   <span className="font-mono text-xs text-[#C81E1E] tabular-nums">
                     0{index + 1}
                   </span>
-                  <span>{point}</span>
+                  <span>
+                    {point.boldText ? (
+                      <>
+                        {point.prefix}
+                        <strong className="font-bold text-[#050B1E]">{point.boldText}</strong>
+                        {point.suffix}
+                      </>
+                    ) : (
+                      point.text
+                    )}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -65,12 +91,12 @@ export function AboutSection() {
                 src={about.image}
                 alt={about.imageAlt}
                 className="w-full h-full object-cover object-center"
-                fallbackTitle="Lagos Hardware & Diagnostics Workshop"
+                fallbackTitle="Azubross Commercial Printing Studio"
               />
             </div>
             <div className="mt-3 flex items-center justify-between text-xs text-slate-500">
               <span>Shop A400 · Mammy Market · Ikeja</span>
-              <span className="font-mono tabular-nums">24-Hour Technical Desk</span>
+              <span className="font-mono tabular-nums">24-Hour Print &amp; ID Desk</span>
             </div>
           </Reveal>
         </div>

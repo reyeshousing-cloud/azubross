@@ -7,10 +7,10 @@ import { Footer } from './components/Footer';
 import { ServiceModal } from './components/ServiceModal';
 import { ProjectModal } from './components/ProjectModal';
 import { HomePage } from './pages/HomePage';
-import { ComputerServicesPage } from './pages/ComputerServicesPage';
-import { NinBvnPage } from './pages/NinBvnPage';
 import { PrintingPage } from './pages/PrintingPage';
-import { PosFinancePage } from './pages/PosFinancePage';
+import { PassportPage } from './pages/PassportPage';
+import { HomeServicePrintingPage } from './pages/HomeServicePrintingPage';
+import { NinBvnPage } from './pages/NinBvnPage';
 import { ContactPage } from './pages/ContactPage';
 
 export default function App() {
@@ -19,10 +19,16 @@ export default function App() {
   const [selectedProject, setSelectedProject] = useState(null);
 
   const handleRequestQuote = (serviceName = '') => {
+    const serviceOptionMap = {
+      'Home Service Printing': 'Home Service Printing (Mainland, Lagos Delivery)',
+      '2-Minute Express Passport Photos': '2-Minute Express Passport Photos (4 or 8 Copies)',
+      'Document Finishing & Book Shop': 'Document Finishing, Typesetting & Book Shop',
+    };
+    const resolvedService = serviceOptionMap[serviceName] || serviceName;
     setSelectedService(null);
     setSelectedProject(null);
     navigate('/contact', {
-      state: serviceName ? { preselectedService: serviceName } : undefined,
+      state: resolvedService ? { preselectedService: resolvedService } : undefined,
     });
   };
 
@@ -43,10 +49,10 @@ export default function App() {
               />
             }
           />
-          <Route path="/computer-services" element={<ComputerServicesPage />} />
+          <Route path="/printing" element={<PrintingPage />} />
+          <Route path="/passport" element={<PassportPage />} />
+          <Route path="/home-service-printing" element={<HomeServicePrintingPage />} />
           <Route path="/nin-bvn" element={<NinBvnPage />} />
-          <Route path="/printing-passport" element={<PrintingPage />} />
-          <Route path="/pos-finance" element={<PosFinancePage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
@@ -65,12 +71,12 @@ export default function App() {
         onClose={() => setSelectedProject(null)}
         onInquireSimilar={(scope) => {
           const scopeMap = {
-            'Computer Service & Spare Parts': 'Computer Service & Maintenance',
-            'Hardware & Computer Training': 'Computer Spare Parts & Training',
-            'Printing Press & Digital Desk': 'Commercial Printing Press',
-            'Identity & Financial Services': 'Licensed NIN & BVN Enrollment',
+            'Express Passport & ID Printing': '2-Minute Express Passport Photos',
+            'Commercial Printing Press': 'Commercial Printing Press',
+            'Doorstep Print Delivery': 'Home Service Printing (Mainland, Lagos Delivery)',
+            'Identity Services': 'Licensed NIN & BVN Enrollment',
           };
-          handleRequestQuote(scopeMap[scope] || 'Computer Service & Maintenance');
+          handleRequestQuote(scopeMap[scope] || 'Commercial Printing Press');
         }}
       />
     </div>

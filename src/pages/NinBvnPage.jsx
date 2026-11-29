@@ -105,17 +105,17 @@ export function NinBvnPage() {
               </div>
               <div>
                 <h3 className="font-display text-base font-semibold text-[#050B1E]">
-                  Home Service Available (T&amp;C Apply)
+                  Home Service Enrollment Available (T&amp;C Apply)
                 </h3>
                 <p className="mt-1 text-sm text-slate-600 leading-relaxed">
-                  Need biometric NIN enrollment at home or at your corporate office? Contact our Ikeja desk to schedule a mobile officer visit.
+                  Need biometric NIN enrollment at home or at your corporate office within Lagos? Contact our Ikeja desk to schedule an enrollment officer.
                 </p>
                 <button
                   type="button"
-                  onClick={() => requestService('Home Service Request (T&C Apply)')}
+                  onClick={() => requestService('Home Service NIN Enrollment (T&C Apply)')}
                   className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#C81E1E] hover:text-[#A81818] transition-colors cursor-pointer"
                 >
-                  <span>Request Home Service</span>
+                  <span>Request Home Service NIN</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>

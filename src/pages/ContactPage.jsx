@@ -1,7 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import { ContactSection } from '../components/ContactSection';
-import { useLocation } from 'react-router-dom';
 
 export function ContactPage() {
   const location = useLocation();
@@ -20,13 +19,13 @@ export function ContactPage() {
           </Link>
 
           <p className="font-mono text-xs text-red-400 tracking-wider uppercase mb-3">
-            24-Hour Service Desk · Ikeja, Lagos
+            24-Hour Service Desk · Ikeja, Mainland Lagos
           </p>
           <h1 className="font-display text-3xl sm:text-5xl font-semibold tracking-[-0.03em] text-white max-w-3xl">
-            Contact Azubross Computers Ltd
+            Contact Azubross Ltd
           </h1>
           <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-            Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos. Reach us for computer services, spare parts, licensed NIN &amp; BVN enrollment, printing, passport photos, or POS support.
+            Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos. Reach us for commercial printing, <strong className="font-bold text-white">Home Service Printing</strong> (we print and deliver to your doorsteps within Mainland, Lagos), 2-minute passport photos, or licensed NIN &amp; BVN services.
           </p>
         </div>
       </section>

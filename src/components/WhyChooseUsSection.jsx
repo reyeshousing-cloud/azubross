@@ -17,7 +17,7 @@ export function WhyChooseUsSection() {
                 src={whyChooseUs.image}
                 alt={whyChooseUs.imageAlt}
                 className="w-full h-full object-cover object-center"
-                fallbackTitle="Enterprise IT Operations & Infrastructure"
+                fallbackTitle="Azubross Licensed NIMC & BVN Desk"
               />
             </div>
           </Reveal>
@@ -45,7 +45,11 @@ export function WhyChooseUsSection() {
                   </span>
                   <div>
                     <h3 className="font-display text-base font-semibold text-[#050B1E]">
-                      {point.title}
+                      {point.isBoldTitle ? (
+                        <strong className="font-bold text-[#050B1E]">{point.title}</strong>
+                      ) : (
+                        point.title
+                      )}
                     </h3>
                     <p className="mt-1 text-sm text-slate-600 leading-relaxed">
                       {point.detail}

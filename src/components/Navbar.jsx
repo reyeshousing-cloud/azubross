@@ -75,7 +75,11 @@ export function Navbar() {
                 }`
               }
             >
-              {item.label}
+              {item.isBold ? (
+                <strong className="font-bold text-[#050B1E]">{item.label}</strong>
+              ) : (
+                item.label
+              )}
             </NavLink>
           ))}
         </nav>
@@ -125,7 +129,11 @@ export function Navbar() {
                   }`
                 }
               >
-                {item.label}
+                {item.isBold ? (
+                  <strong className="font-bold text-[#050B1E]">{item.label}</strong>
+                ) : (
+                  item.label
+                )}
               </NavLink>
             ))}
           </nav>

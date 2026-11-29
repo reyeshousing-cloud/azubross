@@ -17,7 +17,7 @@ export function HeroSection() {
           src={hero.image}
           alt={hero.imageAlt}
           className="w-full h-full object-cover object-center opacity-55"
-          fallbackTitle="Azubross Computers Engineering Team"
+          fallbackTitle="Azubross Printing & Identity Studio"
         />
         <div
           aria-hidden="true"
@@ -35,7 +35,7 @@ export function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-0 md:pt-28 lg:pt-32">
         <div className="max-w-4xl mx-auto text-center">
           <p className="animate-hero-enter text-[11px] sm:text-xs font-medium tracking-[0.18em] text-slate-300 uppercase mb-3.5 sm:mb-5">
-            Ikeja, Lagos · 24-Hour Service Desk
+            Ikeja, Lagos · 24-Hour Print &amp; Identity Desk
           </p>
 
           <h1 className="animate-hero-enter font-display font-semibold tracking-[-0.03em] text-white text-[1.9rem] sm:text-5xl lg:text-[4.15rem] leading-[1.08]">
@@ -44,7 +44,8 @@ export function HeroSection() {
           </h1>
 
           <p className="animate-hero-delay-1 mt-4 sm:mt-6 text-sm sm:text-lg md:text-[19px] text-slate-300 leading-relaxed max-w-2xl mx-auto">
-            {hero.subheadline}
+            From commercial printing, 2-minute passport photos, and licensed NIN &amp; BVN enrollment to{' '}
+            <strong className="font-bold text-white">Home Service Printing</strong>—we print and deliver to your doorsteps within Mainland, Lagos.
           </p>
 
           {/* Compact side-by-side CTAs on mobile so they never block the hero */}
@@ -73,7 +74,7 @@ export function HeroSection() {
             src={hero.image}
             alt={hero.imageAlt}
             className="w-full h-full object-cover object-center"
-            fallbackTitle="Azubross Computers Engineering Team"
+            fallbackTitle="Azubross Printing & Identity Studio"
           />
         </div>
 
@@ -87,7 +88,11 @@ export function HeroSection() {
                 <span className="text-slate-400 uppercase tracking-wider">Verified</span>
               </div>
               <h2 className="font-display text-base font-semibold text-white tracking-tight">
-                {item.title}
+                {item.isBoldTitle ? (
+                  <strong className="font-bold text-white">{item.title}</strong>
+                ) : (
+                  item.title
+                )}
               </h2>
               <p className="mt-1 sm:mt-1.5 text-sm text-slate-300/90 leading-relaxed">
                 {item.description}

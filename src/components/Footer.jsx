@@ -66,7 +66,11 @@ export function Footer({ onSelectService }) {
                     to={item.path}
                     className="text-slate-400 hover:text-white transition-colors"
                   >
-                    {item.label}
+                    {item.isBold ? (
+                      <strong className="font-bold text-white">{item.label}</strong>
+                    ) : (
+                      item.label
+                    )}
                   </Link>
                 </li>
               ))}
@@ -86,7 +90,11 @@ export function Footer({ onSelectService }) {
                     onClick={() => onSelectService(service)}
                     className="text-left text-slate-400 hover:text-white transition-colors cursor-pointer"
                   >
-                    {service.title}
+                    {service.isBoldTitle ? (
+                      <strong className="font-bold text-white">{service.title}</strong>
+                    ) : (
+                      service.title
+                    )}
                   </button>
                 </li>
               ))}

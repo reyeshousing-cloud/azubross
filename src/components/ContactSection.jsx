@@ -56,15 +56,13 @@ function validateForm(values) {
 }
 
 const SERVICE_OPTIONS = [
-  'Computer Service & Maintenance',
-  'Computer Spare Parts & Training',
+  'Commercial Printing Press',
+  'Home Service Printing (Mainland, Lagos Delivery)',
+  '2-Minute Express Passport Photos (4 or 8 Copies)',
   'Licensed NIN & BVN Enrollment',
   'NIN / BVN Data Correction (Name, DOB, Phone, Sex, Address)',
-  'Commercial Printing Press',
-  '2-Minute Express Passport Photos',
-  'POS & Daily Contribution Services',
-  'Online Registration & Book Shop',
-  'Home Service Request (T&C Apply)',
+  'Document Finishing, Typesetting & Book Shop',
+  'Home Service NIN Enrollment (T&C Apply)',
 ];
 
 export function ContactSection({ preselectedService = '' }) {
@@ -128,7 +126,7 @@ export function ContactSection({ preselectedService = '' }) {
         setStatus({
           type: 'success',
           message:
-            'Thank you. Your request has been received by Azubross Computers Ltd and our Ikeja team will respond promptly.',
+            'Thank you. Your request has been received by Azubross Ltd and our Ikeja desk will respond promptly.',
           referenceId: response.referenceId,
         });
         setFormValues({
@@ -153,7 +151,7 @@ export function ContactSection({ preselectedService = '' }) {
   };
 
   const whatsappUrl = `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(
-    'Hello Azubross Computers Ltd, I would like to request support or a service quote.'
+    'Hello Azubross Ltd, I would like to place a printing order, book Home Service Printing in Mainland Lagos, or inquire about NIN/BVN.'
   )}`;
 
   return (
@@ -165,11 +163,13 @@ export function ContactSection({ preselectedService = '' }) {
               CONTACT US
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] text-[#050B1E]">
-              Visit Our Ikeja Centre or Request a Service
+              Visit Our Ikeja Centre or Book Home Service Printing
             </h2>
           </div>
           <p className="text-sm sm:text-base text-slate-600 max-w-md leading-relaxed">
-            Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja—open 24 hours daily for walk-ins, home service, and business support.
+            Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja—open 24 hours. With{' '}
+            <strong className="font-bold text-[#050B1E]">Home Service Printing</strong>, we print and
+            deliver straight to your doorsteps within Mainland, Lagos.
           </p>
         </Reveal>
 
@@ -432,7 +432,7 @@ export function ContactSection({ preselectedService = '' }) {
                   rows={4}
                   value={formValues.message}
                   onChange={handleChange}
-                  placeholder="Describe your computer issue, NIN/BVN update, printing order, or home service request..."
+                  placeholder="Describe your printing order, Mainland Lagos doorstep delivery address, passport count, or NIN/BVN request..."
                   aria-invalid={Boolean(errors.message)}
                   className={`w-full rounded-lg border px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 bg-slate-50/70 focus:bg-white focus:outline-none focus:ring-2 transition-colors resize-y ${
                     errors.message
@@ -447,7 +447,7 @@ export function ContactSection({ preselectedService = '' }) {
 
               <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <p className="text-xs text-slate-500">
-                  24-hour service desk at Mammy Market, TA Lagbaja Cantonment, Ikeja.
+                  24-hour print &amp; NIN/BVN desk · Doorstep delivery within Mainland, Lagos.
                 </p>
 
                 <button

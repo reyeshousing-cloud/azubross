@@ -5,7 +5,7 @@ import { Reveal } from './Reveal';
 
 export function CtaBanner() {
   const whatsappUrl = `https://wa.me/${SITE_CONFIG.contact.whatsappNumber}?text=${encodeURIComponent(
-    'Hello Azubross Computers Ltd, I would like assistance with computer/IT support in Lagos.'
+    'Hello Azubross Ltd, I would like to place a printing order, book Home Service Printing in Mainland Lagos, or schedule NIN/BVN enrollment.'
   )}`;
 
   return (
@@ -14,13 +14,15 @@ export function CtaBanner() {
         <Reveal className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
           <div className="max-w-2xl">
             <p className="text-xs font-mono text-red-400 tracking-wider uppercase mb-2">
-              24-Hour Support · Ikeja, Lagos
+              24-Hour Print &amp; ID Desk · Mainland, Lagos Delivery
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] text-white">
-              Need Professional Computer Support?
+              Need Printing or Licensed NIN/BVN Services?
             </h2>
             <p className="mt-3 text-base sm:text-lg text-slate-300 leading-relaxed">
-              Let&apos;s get your technology, identity enrollment, or printing project moving smoothly today.
+              Order <strong className="font-bold text-white">Home Service Printing</strong>—we print
+              and deliver to your doorsteps within Mainland, Lagos, or visit Shop A400, Ikeja for
+              2-minute passports and NIN/BVN enrollment.
             </p>
           </div>
 

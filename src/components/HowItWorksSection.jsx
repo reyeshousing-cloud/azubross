@@ -15,7 +15,9 @@ export function HowItWorksSection() {
             </h2>
           </div>
           <p className="text-sm sm:text-base text-slate-600 max-w-md leading-relaxed">
-            Four structured steps to get your computer, NIN/BVN update, printing order, or financial transaction handled smoothly.
+            Four simple steps for your printing order,{' '}
+            <strong className="font-bold text-[#050B1E]">Home Service Printing</strong> delivery in
+            Mainland, Lagos, express passport shoot, or NIN/BVN update.
           </p>
         </Reveal>
 

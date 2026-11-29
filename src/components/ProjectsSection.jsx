@@ -4,14 +4,14 @@ import { SITE_CONFIG } from '../data/siteConfig';
 import { Reveal } from './Reveal';
 import { SafeImage } from './SafeImage';
 
-const CATEGORIES = ['All', 'Computer & IT', 'Printing & Passport', 'NIN & BVN'];
+const CATEGORIES = ['All', 'Printing Press', 'Passport & ID', 'Home Service Printing', 'NIN & BVN'];
 
-function ServiceHubBlueprintVisual() {
+function IdentityBlueprintVisual() {
   return (
     <div className="w-full h-full bg-[#050B1E] bg-architectural-grid text-slate-200 p-6 flex flex-col justify-between select-none">
       <div className="flex items-center justify-between text-xs font-mono text-slate-400">
         <span>SHOP A400 · MAMMY MARKET</span>
-        <span className="text-red-400 tabular-nums">24-HOUR DESK</span>
+        <span className="text-red-400 tabular-nums">LICENSED AGENT</span>
       </div>
 
       <svg
@@ -35,16 +35,16 @@ function ServiceHubBlueprintVisual() {
         <text x="270" y="34" textAnchor="middle" fill="#F8FAFC" fontSize="9.5" fontFamily="JetBrains Mono, monospace">BVN BIOMETRICS</text>
 
         <rect x="105" y="70" width="150" height="30" rx="6" fill="#102566" stroke="#EF4444" strokeWidth="1.2" />
-        <text x="180" y="89" textAnchor="middle" fill="#FFFFFF" fontSize="9.5" fontWeight="600" fontFamily="JetBrains Mono, monospace">AZUBROSS SERVICE HUB</text>
+        <text x="180" y="89" textAnchor="middle" fill="#FFFFFF" fontSize="9.5" fontWeight="600" fontFamily="JetBrains Mono, monospace">AZUBROSS IDENTITY HUB</text>
 
         <rect x="20" y="148" width="110" height="28" rx="6" fill="#0A1B4D" stroke="#334155" />
-        <text x="75" y="166" textAnchor="middle" fill="#CBD5E1" fontSize="9" fontFamily="JetBrains Mono, monospace">VISA · MC · VERVE</text>
+        <text x="75" y="166" textAnchor="middle" fill="#CBD5E1" fontSize="9" fontFamily="JetBrains Mono, monospace">NAME &amp; DOB FIX</text>
 
         <rect x="138" y="148" width="84" height="28" rx="6" fill="#0A1B4D" stroke="#334155" />
-        <text x="180" y="166" textAnchor="middle" fill="#CBD5E1" fontSize="9" fontFamily="JetBrains Mono, monospace">2-MIN PHOTO</text>
+        <text x="180" y="166" textAnchor="middle" fill="#CBD5E1" fontSize="9" fontFamily="JetBrains Mono, monospace">PHONE &amp; SEX</text>
 
         <rect x="230" y="148" width="110" height="28" rx="6" fill="#0A1B4D" stroke="#334155" />
-        <text x="285" y="166" textAnchor="middle" fill="#CBD5E1" fontSize="9" fontFamily="JetBrains Mono, monospace">DAILY SAVINGS</text>
+        <text x="285" y="166" textAnchor="middle" fill="#CBD5E1" fontSize="9" fontFamily="JetBrains Mono, monospace">HOME SERVICE</text>
       </svg>
 
       <div className="flex items-center justify-between text-xs text-slate-400">
@@ -72,10 +72,12 @@ export function ProjectsSection({ onSelectProject }) {
               OUR WORK
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.025em] text-[#050B1E]">
-              Service Showcase Across Every Division
+              Printing &amp; Identity Showcase Across Mainland Lagos
             </h2>
             <p className="mt-4 text-base text-slate-600 leading-relaxed">
-              From laptop repairs and genuine spare parts to licensed NIN/BVN enrollment, commercial printing, and 24-hour POS services.
+              From commercial printing, 2-minute passport photos, and licensed NIN/BVN enrollment to{' '}
+              <strong className="font-bold text-[#050B1E]">Home Service Printing</strong> delivered
+              straight to your doorsteps within Mainland, Lagos.
             </p>
           </Reveal>
 
@@ -113,8 +115,8 @@ export function ProjectsSection({ onSelectProject }) {
             <Reveal key={project.id} delay={index * 60}>
               <article className="interactive-card group h-full rounded-xl bg-white border border-slate-200 hover:border-slate-300 overflow-hidden flex flex-col">
                 <div className="aspect-[4/3] w-full overflow-hidden bg-slate-100 border-b border-slate-200/80">
-                  {project.visualType === 'service-blueprint' ? (
-                    <ServiceHubBlueprintVisual />
+                  {project.visualType === 'identity-blueprint' ? (
+                    <IdentityBlueprintVisual />
                   ) : (
                     <SafeImage
                       src={project.image}

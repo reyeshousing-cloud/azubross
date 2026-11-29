@@ -1,15 +1,16 @@
 /**
- * Azubross Computers Ltd — Central Business Configuration
- * All details verified from official company flyers.
+ * Azubross Ltd — Central Business Configuration
+ * Focused strictly on Commercial Printing, Home Service Printing (Mainland Lagos Delivery),
+ * 2-Minute Express Passport Studio, and Licensed NIN & BVN Enrollment.
  */
 
 export const SITE_CONFIG = {
-  companyName: 'Azubross Computers Ltd',
-  brandShort: 'Azubross Computers',
-  shortMark: 'AC',
-  tagline: 'Computer Services · Licensed NIN & BVN · Printing Press · POS & Financial Services',
+  companyName: 'Azubross Ltd',
+  brandShort: 'Azubross',
+  shortMark: 'AZ',
+  tagline: 'Commercial Printing Press · Home Service Printing · Licensed NIN & BVN Services',
   description:
-    'Azubross Computers Ltd provides 24-hour computer maintenance, genuine spare parts supply, licensed NIMC NIN & BVN enrollment, commercial printing, 2-minute passport photography, and POS financial services in Ikeja, Lagos.',
+    'Azubross Ltd delivers 24-hour commercial printing, 2-minute passport photography, Home Service Printing directly to your doorstep within Mainland, Lagos, and licensed NIMC NIN & BVN enrollment from Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja.',
 
   contact: {
     phoneDisplay: '+234 902 419 1097',
@@ -18,14 +19,14 @@ export const SITE_CONFIG = {
     secondaryPhoneHref: 'tel:+2348063506124',
     whatsappNumber: '2349024191097',
     whatsappDisplay: '+234 902 419 1097',
-    email: 'hello@azubrosscomputers.ng',
-    locationShort: 'Ikeja, Lagos, Nigeria',
+    email: 'hello@azubross.ng',
+    locationShort: 'Ikeja, Mainland Lagos',
     addressFull: 'Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos, Nigeria',
-    serviceHoursSummary: '24-Hour Services · Home Service Available (T&C Apply)',
+    serviceHoursSummary: '24-Hour Services · We Print & Deliver Within Mainland, Lagos',
     businessHours: [
       { days: 'Service Desk', hours: '24 Hours Daily' },
       { days: 'Walk-In Centre', hours: 'Shop A400, Mammy Market' },
-      { days: 'Home Service', hours: 'Available (T&C Apply)' },
+      { days: 'Doorstep Delivery', hours: 'Mainland, Lagos' },
     ],
   },
 
@@ -37,301 +38,320 @@ export const SITE_CONFIG = {
 
   navigation: [
     { id: 'home', label: 'Home', path: '/' },
-    { id: 'computer-services', label: 'Computer & IT', path: '/computer-services' },
+    { id: 'printing', label: 'Printing Press', path: '/printing' },
+    { id: 'passport', label: 'Express Passport', path: '/passport' },
+    { id: 'home-service', label: 'Home Service Printing', path: '/home-service-printing', isBold: true },
     { id: 'nin-bvn', label: 'NIN & BVN', path: '/nin-bvn' },
-    { id: 'printing', label: 'Printing & Passport', path: '/printing-passport' },
-    { id: 'pos-finance', label: 'POS & Finance', path: '/pos-finance' },
     { id: 'contact', label: 'Contact', path: '/contact' },
   ],
 
   hero: {
-    image: '/src/assets/images/hero_lagos_it_team_1795917366782.jpg',
-    imageAlt: 'Azubross Computers Ltd technical team collaborating in Lagos',
-    headline: 'Your Trusted Partner for Smarter IT, Identity & Printing Solutions',
+    image: '/src/assets/images/hero_printing_identity_team_1795964037363.jpg',
+    imageAlt: 'Azubross Ltd printing press and identity services team reviewing printed proofs in Lagos',
+    headline: 'Precision Printing, Express Passports & Licensed NIN/BVN Services',
     subheadline:
-      '24-hour computer repairs and spare parts, licensed NIN & BVN enrollment, commercial printing press, 2-minute passport photos, and POS financial services in Ikeja, Lagos.',
-    primaryCta: 'Request a Free Quote',
-    secondaryCta: 'Explore Our Services',
+      'From commercial printing, 2-minute passport photos, and licensed NIN & BVN enrollment to Home Service Printing—we print and deliver to your doorsteps within Mainland, Lagos.',
+    primaryCta: 'Request a Quote',
+    secondaryCta: 'Explore Services',
     highlights: [
       {
-        id: '24-hour-service',
-        title: '24-Hour Service Desk',
-        description: 'Dependable round-the-clock support for urgent computer, printing, and POS needs.',
-        icon: 'zap',
+        id: 'home-service-printing',
+        title: 'Home Service Printing',
+        isBoldTitle: true,
+        description: 'Order from your comfort zone—we print and deliver straight to your doorsteps within Mainland, Lagos.',
       },
       {
         id: 'licensed-nin-bvn',
         title: 'Licensed NIN & BVN Agent',
-        description: 'Official NIMC & BVN enrollment plus name, DOB, phone, sex, and address corrections.',
-        icon: 'checkShield',
+        isBoldTitle: false,
+        description: 'Official NIMC & BVN enrollment plus Name, DOB, Phone Number, Sex, and Address corrections.',
       },
       {
-        id: 'all-in-one',
-        title: 'Home Service Available',
-        description: 'Comfort-zone printing orders and mobile NIN enrollment at your doorstep (T&C apply).',
-        icon: 'headset',
+        id: '24-hour-press',
+        title: '24-Hour Print & Passport Studio',
+        isBoldTitle: false,
+        description: 'Round-the-clock printing press and 2-minute express passport photographs (₦750 / ₦1,000).',
       },
     ],
   },
 
   about: {
     kicker: 'WHO WE ARE',
-    heading: "Technology, Identity & Printing Needs? We've Got You Covered.",
+    heading: 'Quality Printing & Licensed Identity Enrollment Under One Roof.',
     description:
-      'Located at Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos, Azubross Computers Ltd brings together certified computer technicians, licensed NIMC/BVN enrollment officers, high-grade commercial printing, and reliable POS financial services under one roof.',
+      'Located at Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja, Lagos, Azubross Ltd combines a full-scale commercial printing press, a 2-minute express passport studio, and a licensed NIMC NIN & BVN enrollment centre.',
     secondaryNote:
-      'From diagnosing laptops and supplying computer spare parts to delivering 2-minute passport photographs, flex banners, and NIN/BVN data corrections, we serve individuals, families, and businesses 24 hours a day.',
-    image: '/src/assets/images/about_laptop_technician_1795917369054.jpg',
-    imageAlt: 'Azubross computer technician servicing a laptop motherboard at our Lagos workshop',
+      'Need prints without leaving your home or office? Through our Home Service Printing desk, we print and deliver directly to your doorsteps within Mainland, Lagos—24 hours a day.',
+    image: '/src/assets/images/about_printing_press_studio_1795964037220.jpg',
+    imageAlt: 'Modern commercial digital printing press producing crisp flyers, wedding invitations, letterheads, and calendars',
     ctaLabel: 'Why Choose Azubross',
   },
 
   services: [
     {
-      id: 'computer-service-maintenance',
-      pageId: 'computer-services',
-      path: '/computer-services',
-      title: 'Computer Service & Maintenance',
-      shortDescription: 'Professional computer repair, preventive maintenance, OS installation, and system troubleshooting.',
-      icon: 'laptop',
-      turnaround: '24-Hour Service Desk',
+      id: 'commercial-printing-press',
+      pageId: 'printing',
+      path: '/printing',
+      title: 'Commercial Printing Press',
+      shortDescription:
+        'High-resolution flex banners, posters, plastic ID cards, wedding cards, calendars, letterheads, and receipts.',
+      icon: 'printer',
+      turnaround: '24-Hour Print Desk',
       deliverables: [
-        'Desktop and laptop hardware diagnostics and board-level repair',
-        'Regular computer maintenance, cooling renewal, and virus cleanup',
-        'Windows & software installation, configuration, and driver updates',
-        'Performance upgrades including RAM and SSD installations',
+        'Plastic ID cards, complimentary business cards, and official letterheads',
+        'Flex banners, posters, custom calendars, and receipt/invoice booklets',
+        'Wedding cards, invitation cards, and event programmes',
+        'Photocopy, scanning, typesetting, laminating, and spiral binding',
       ],
       overview:
-        'Our technical workshop handles complete computer servicing, fault diagnostics, and preventive maintenance so your laptops and desktops stay fast and reliable.',
-    },
-    {
-      id: 'spare-parts-training',
-      pageId: 'computer-services',
-      path: '/computer-services',
-      title: 'Computer Spare Parts & Training',
-      shortDescription: 'Sales and supply of genuine computer spare parts plus practical ICT & computer training.',
-      icon: 'cpu',
-      turnaround: 'In-Stock & Custom Order',
-      deliverables: [
-        'Sales and suppliers of genuine computer spare parts, batteries, and chargers',
-        'Replacement screens, keyboards, SSDs, RAM modules, and accessories',
-        'Hands-on computer training for beginners, students, and office staff',
-        'Online portal registration, typesetting, and book shop stationery supplies',
-      ],
-      overview:
-        'Source dependable computer components and accessories directly from our Ikeja centre, or enroll in structured computer training designed for real-world productivity.',
+        'Azubross Printing Press delivers sharp, vibrant commercial and event prints with clean finishing—available at our Ikeja press or delivered across Mainland, Lagos.',
     },
     {
       id: 'nin-bvn-enrollment',
       pageId: 'nin-bvn',
       path: '/nin-bvn',
       title: 'Licensed NIN & BVN Enrollment',
-      shortDescription: 'Authorized NIMC National Identification Number (NIN) & BVN registration and data correction.',
+      shortDescription:
+        'Authorized NIMC National Identification Number (NIN) & BVN registration and official data corrections.',
       icon: 'shield',
       turnaround: 'Walk-In or Home Service',
       deliverables: [
         'New NIN enrollment and BVN biometric registration',
         'Correction of Name and Date of Birth (DOB)',
         'Correction of Phone Number, Sex, and Residential Address',
-        'Convenient home service enrollment available (T&C apply)',
+        'Convenient home service biometric enrollment available (T&C apply)',
       ],
       overview:
-        'As a licensed NIN and BVN enrollment agent, Azubross Computers Ltd processes new registrations and official NIMC data corrections accurately without stress.',
+        'As a licensed NIN and BVN agent, Azubross Ltd processes new registrations and official NIMC data updates accurately and without delay.',
     },
     {
-      id: 'printing-press',
-      pageId: 'printing',
-      path: '/printing-passport',
-      title: 'Commercial Printing Press',
-      shortDescription: 'Best quality printing from your comfort zone: flex banners, ID cards, wedding cards, calendars & receipts.',
-      icon: 'printer',
-      turnaround: 'Express Turnaround',
+      id: 'home-service-printing',
+      pageId: 'home-service',
+      path: '/home-service-printing',
+      isBoldTitle: true,
+      title: 'Home Service Printing',
+      shortDescription:
+        'Send your files from home or office—we print and deliver directly to your doorsteps within Mainland, Lagos.',
+      icon: 'truck',
+      turnaround: 'Mainland Lagos Delivery',
       deliverables: [
-        'Plastic ID cards, complimentary/business cards, and official letterheads',
-        'Flex banners, posters, calendars, and receipt booklets',
-        'Wedding invitation cards and event stationery',
-        'Photocopy, scanning, typesetting, laminating, and spiral binding',
+        'Remote file submission via WhatsApp or email from your comfort zone',
+        'Pre-press proofing before production begins',
+        'Doorstep courier delivery anywhere within Mainland, Lagos',
+        'Available for bulk flyers, ID cards, invitations, receipts, and flex banners',
       ],
       overview:
-        'Azubross Printing Press delivers sharp, durable commercial prints for corporate offices, events, and everyday documents—available in-shop or from your comfort zone.',
+        'Skip traffic and queues with Home Service Printing. Send us your design or text, approve your proof, and we print and deliver to your doorsteps within Mainland, Lagos.',
     },
     {
       id: 'express-passport',
-      pageId: 'printing',
-      path: '/printing-passport',
+      pageId: 'passport',
+      path: '/passport',
       title: '2-Minute Express Passport Photos',
-      shortDescription: 'Crisp, regulation-ready passport photographs printed in 2 minutes: 4 copies ₦750 · 8 copies ₦1,000.',
+      shortDescription:
+        'Studio-grade passport photographs ready in 2 minutes: 4 copies ₦750 · 8 copies ₦1,000.',
       icon: 'camera',
       turnaround: 'Ready in 2 Minutes',
       deliverables: [
-        'Studio lighting and clean background compliant with visa & ID standards',
+        'Studio lighting and clean background compliant with visa & official standards',
         '4 Passport Copies — ₦750',
         '8 Passport Copies — ₦1,000',
-        'Instant digital copy or physical print delivery',
+        'Instant physical prints and optional digital copy',
       ],
       overview:
-        'Need urgent passport photographs for official forms, school admissions, or travel? Walk in and leave with studio-grade prints in just 2 minutes.',
+        'Walk into our Ikeja studio and receive crisp, regulation-ready passport photographs printed and neatly trimmed in just 2 minutes.',
     },
     {
-      id: 'pos-daily-contribution',
-      pageId: 'pos-finance',
-      path: '/pos-finance',
-      title: 'POS & Daily Contribution Services',
-      shortDescription: 'Fast POS withdrawals & transfers (Visa, Mastercard, Verve) plus structured daily contribution savings.',
-      icon: 'creditCard',
-      turnaround: '24-Hour Financial Desk',
+      id: 'document-finishing-stationery',
+      pageId: 'printing',
+      path: '/printing',
+      title: 'Document Finishing & Book Shop',
+      shortDescription:
+        'Typesetting, photocopy, scanning, laminating, spiral binding, online registration, and everyday stationery.',
+      icon: 'fileText',
+      turnaround: 'Same-Hour Service',
       deliverables: [
-        'Instant POS cash withdrawals, deposits, and bank transfers',
-        'Full support for Visa, Mastercard, and Verve debit cards',
-        'Trusted Daily Contribution (thrift savings) management',
-        'Safe, transparent transaction receipts at Mammy Market, Ikeja',
+        'Precision document typesetting, photocopy, and high-DPI scanning',
+        'Heavy-duty thermal laminating and neat spiral binding',
+        'Online portal registration assistance and document preparation',
+        'Book shop stationery, envelopes, and office paper supplies',
       ],
       overview:
-        'Access cash, execute transfers across Nigerian banks, and build consistent savings through our dependable Daily Contribution and POS financial desk.',
+        'Complete document handling under one roof—from raw manuscript typesetting and scanning to laminated, spiral-bound final presentations.',
     },
   ],
 
   whyChooseUs: {
-    heading: 'Why Customers & Businesses Trust Azubross',
+    heading: 'Why Clients Across Mainland Lagos Trust Azubross',
     subtext:
-      'Serving TA Lagbaja Cantonment, Ikeja, and greater Lagos with honest service, fast turnaround, and reliable expertise around the clock.',
-    image: '/src/assets/images/why_choose_server_engineer_1795917368019.jpg',
-    imageAlt: 'Azubross technical specialist inspecting enterprise computer and network hardware',
+      'Serving TA Lagbaja Cantonment, Ikeja, and all Mainland Lagos neighbourhoods with crisp print quality, licensed identity services, and doorstep convenience.',
+    image: '/src/assets/images/why_nin_bvn_desk_1795964038576.jpg',
+    imageAlt: 'Licensed NIMC enrollment officer at the Azubross identity registration desk',
     points: [
       {
-        title: '24-Hour Service Availability',
-        detail: 'Round-the-clock service desk for urgent document, computer, and financial needs.',
+        title: 'Home Service Printing & Doorstep Delivery',
+        isBoldTitle: true,
+        detail: 'We print and deliver directly to your doorsteps within Mainland, Lagos.',
       },
       {
         title: 'Licensed NIMC NIN & BVN Agent',
-        detail: 'Authorized biometric enrollment and official data corrections you can trust.',
+        detail: 'Authorized biometric enrollment plus Name, DOB, Phone, Sex & Address updates.',
       },
       {
-        title: 'Home Service Option (T&C Apply)',
-        detail: 'Request mobile NIN enrollment or comfort-zone printing delivery anywhere in Ikeja.',
+        title: '24-Hour Printing & Service Desk',
+        detail: 'Round-the-clock production for urgent business, academic, and event deadlines.',
       },
       {
-        title: 'Genuine Computer Spare Parts',
-        detail: 'Tested replacement parts, accessories, and dependable hardware repairs.',
+        title: '2-Minute Express Passport Studio',
+        detail: 'Transparent pricing: 4 copies for ₦750 and 8 copies for ₦1,000.',
       },
       {
-        title: '2-Minute Express Studio & Printing',
-        detail: 'Instant passport photos (₦750 / ₦1,000) and sharp commercial printing finishes.',
+        title: 'Best Quality Printing Finishes',
+        detail: 'Crisp colour accuracy on flex banners, wedding cards, plastic ID cards & calendars.',
       },
       {
-        title: 'Transparent & Friendly Pricing',
-        detail: 'Clear upfront pricing with zero hidden charges across every service division.',
+        title: 'Home Service NIN Enrollment (T&C Apply)',
+        detail: 'Mobile biometric capture available for families, executives, and offices.',
       },
     ],
-    // Editable placeholder metrics — update with verified business figures anytime
     metrics: [
-      { id: 'availability', target: 24, suffix: 'hr', label: 'Round-the-Clock Service Desk' },
+      { id: 'availability', target: 24, suffix: 'hr', label: 'Round-the-Clock Print & Support Desk' },
       { id: 'passportSpeed', target: 2, suffix: ' min', label: 'Express Passport Turnaround' },
-      { id: 'servicesCount', target: 20, suffix: '+', label: 'IT, NIN, Print & POS Services' },
+      { id: 'mainlandCoverage', target: 100, suffix: '%', label: 'Mainland Lagos Doorstep Delivery' },
     ],
   },
 
   processSteps: [
     {
       number: '01',
-      title: 'Visit or Call Us',
-      description: 'Walk into Shop A400, Mammy Market, Ikeja, or call +234 902 419 1097 / +234 806 350 6124.',
+      title: 'Send Order or Walk In',
+      description: 'Visit Shop A400, Mammy Market, Ikeja, or send your print brief on WhatsApp.',
     },
     {
       number: '02',
-      title: 'Confirm Requirements',
-      description: 'We assess your computer, NIN/BVN update, printing specification, or financial request.',
+      title: 'Confirm Proof & Details',
+      description: 'We verify your print artwork, passport count, or NIN/BVN enrollment records.',
     },
     {
       number: '03',
-      title: 'Fast Execution',
-      description: 'Our specialists deliver prompt repairs, biometric capture, express passports, or printing.',
+      title: 'Fast Production or Capture',
+      description: 'Your prints roll off the press or your biometric NIN/BVN capture is completed.',
     },
     {
       number: '04',
-      title: 'Ready for Pickup or Delivery',
-      description: 'Collect at our Ikeja desk or opt for home/comfort-zone service where applicable.',
+      title: 'Mainland Doorstep Delivery',
+      description: 'Pick up at our Ikeja desk or let us deliver right to your doorstep in Mainland, Lagos.',
     },
   ],
 
   projects: [
     {
-      id: 'computer-repairs-parts',
-      category: 'Computer & IT',
-      title: 'Laptop Diagnostics, Maintenance & Spare Parts Supply',
+      id: 'passport-id-studio',
+      category: 'Passport & ID',
+      title: '2-Minute Express Passports & Plastic Staff ID Cards',
       location: 'Ikeja, Lagos',
-      scope: 'Computer Service & Spare Parts',
+      scope: 'Express Passport & ID Printing',
       summary:
-        'Complete motherboard servicing, SSD/RAM upgrades, screen replacements, and genuine spare parts supply for individual and office systems.',
-      outcome: 'Restored peak system speed and extended device reliability.',
-      image: '/src/assets/images/project_laptop_diagnostics_1795917369332.jpg',
-      imageAlt: 'Laptop motherboard maintenance and diagnostics on a clean ESD workbench',
+        'Studio-lit passport photographs (4 copies ₦750 · 8 copies ₦1,000), laminated PVC plastic ID cards, and crisp complimentary business cards.',
+      outcome: 'Delivered same-day with clean cuts and durable lamination.',
+      image: '/src/assets/images/project_passport_id_studio_1795964038389.jpg',
+      imageAlt: 'Express passport photographs, PVC plastic ID cards, and complimentary business cards',
       visualType: 'image',
     },
     {
-      id: 'workstation-upgrades-training',
-      category: 'Computer & IT',
-      title: 'Desktop Workstation Upgrades & ICT Training Setup',
-      location: 'TA Lagbaja Cantonment, Ikeja',
-      scope: 'Hardware & Computer Training',
-      summary:
-        'Configured high-speed desktop workstations with fresh operating systems, productivity suites, and hands-on training workspaces.',
-      outcome: 'Equipped staff and students with fast, ready-to-use computing tools.',
-      image: '/src/assets/images/project_workstation_upgrade_1795917368969.jpg',
-      imageAlt: 'Upgraded desktop workstation open on an engineering bench',
-      visualType: 'image',
-    },
-    {
-      id: 'office-it-online-reg',
-      category: 'Printing & Passport',
-      title: 'Office Document Processing, Printing & Online Registration',
+      id: 'commercial-wedding-printing',
+      category: 'Printing Press',
+      title: 'Wedding Cards, Calendars, Spiral Binding & Flex Proofs',
       location: 'Ikeja, Lagos',
-      scope: 'Printing Press & Digital Desk',
+      scope: 'Commercial Printing Press',
       summary:
-        'Delivered corporate letterheads, plastic ID cards, flex banners, spiral-bound manuals, and online portal registrations.',
-      outcome: 'Single-desk turnaround from typesetting to laminated finishing.',
-      image: '/src/assets/images/project_office_deployment_1795917367588.jpg',
-      imageAlt: 'Modern Lagos office equipped with dual-monitor workstations and printed documentation',
+        'Produced foil-accented wedding invitations, wall calendars, receipt booklets, spiral-bound manuals, posters, and vibrant flex banners.',
+      outcome: 'Sharp colour consistency from proof to finished batch.',
+      image: '/src/assets/images/project_commercial_prints_1795964037956.jpg',
+      imageAlt: 'Printed wedding invitations, calendars, spiral-bound booklets, and receipt books',
       visualType: 'image',
     },
     {
-      id: 'nin-bvn-pos-hub',
+      id: 'mainland-doorstep-delivery',
+      category: 'Home Service Printing',
+      title: 'Home Service Printing & Mainland Lagos Doorstep Dispatch',
+      location: 'Mainland, Lagos',
+      scope: 'Doorstep Print Delivery',
+      summary:
+        'Remote print orders carefully packaged and dispatched directly to client homes and offices across Ikeja, Yaba, Surulere, and Mainland Lagos.',
+      outcome: 'Zero traffic hassle—we print and deliver right to your doorsteps.',
+      image: '/src/assets/images/azubross_mainland_delivery_1795964482580.jpg',
+      imageAlt: 'Azubross sealed print packages and rolled posters ready for Mainland Lagos doorstep delivery',
+      visualType: 'image',
+    },
+    {
+      id: 'nin-bvn-enrollment-hub',
       category: 'NIN & BVN',
-      title: 'Licensed NIN / BVN Enrollment & 24-Hour POS Desk',
+      title: 'Licensed NIMC NIN & BVN Enrollment & Data Corrections',
       location: 'Shop A400, Mammy Market, Ikeja',
-      scope: 'Identity & Financial Services',
+      scope: 'Identity Services',
       summary:
-        'Integrated biometric enrollment station for NIN/BVN registrations and data corrections alongside Visa, Mastercard, and Verve POS & Daily Contribution services.',
-      outcome: 'Fast, compliant identity and cash services 24 hours daily.',
+        'Authorized processing for new NIN and BVN enrollment plus Name, Date of Birth, Phone Number, Sex, and Address corrections—with home service available.',
+      outcome: 'Fast, compliant biometric enrollment walk-in or at home.',
       image: null,
-      imageAlt: 'Azubross NIN, BVN, and POS service architecture diagram',
-      visualType: 'service-blueprint',
+      imageAlt: 'Licensed NIMC NIN and BVN enrollment service schematic',
+      visualType: 'identity-blueprint',
     },
   ],
 
   divisions: {
-    computerServices: {
-      subtitle: 'Workshop Repairs · Genuine Spare Parts · ICT Training · Online Services',
-      cards: [
+    printing: {
+      subtitle: 'Best Quality Printing Ever — Shop A400, Mammy Market, Ikeja & Mainland Delivery',
+      catalog: [
+        'Plastic I.D Cards',
+        'Letter Heading',
+        'Posters & Flex Banners',
+        'Wedding Cards & Invitation Cards',
+        'Complimentary / Business Cards',
+        'Calendars',
+        'Receipts & Invoice Booklets',
+        'Photocopy & Scanning',
+        'Typesetting & Online Registration',
+        'Laminating, Spiral Binding & Book Shop',
+      ],
+    },
+    passport: {
+      subtitle: 'Crisp, Regulation-Ready Studio Passport Photographs in 2 Minutes',
+      pricing: [
+        { copies: '4 Copies', price: '₦750', note: 'Ready in 2 minutes' },
+        { copies: '8 Copies', price: '₦1,000', note: 'Ready in 2 minutes' },
+      ],
+      features: [
+        'Clean white or custom studio background compliant with official guidelines',
+        'High-resolution instant drying photo paper',
+        'Precision die-cut edges ready for passports, visas, schools & IDs',
+        'Digital copy option available on request',
+      ],
+    },
+    homeServicePrinting: {
+      subtitle: 'We Print and Deliver to Your Doorsteps Within Mainland, Lagos',
+      areas: [
+        'Ikeja & GRA',
+        'Yaba & Ebute Metta',
+        'Surulere',
+        'Maryland & Anthony',
+        'Ojodu & Berger',
+        'Ogba & Agege',
+        'Gbagada & Bariga',
+        'Oshodi & Isolo',
+      ],
+      steps: [
         {
-          title: 'Computer Service & Maintenance',
-          description:
-            'Hardware troubleshooting, motherboard servicing, OS installation, virus removal, and routine preventive maintenance for laptops and desktop PCs.',
+          title: 'Send Your File or Concept',
+          detail: 'Share your document, design, or print instructions via WhatsApp (+234 902 419 1097) or our quote form.',
         },
         {
-          title: 'Sales & Suppliers of Computer Spare Parts',
-          description:
-            'Reliable supply of laptop chargers, batteries, LED/LCD screens, keyboards, hard drives, NVMe SSDs, RAM modules, mice, and system accessories.',
+          title: 'Approve Digital Proof & Quote',
+          detail: 'Confirm layout, paper stock, quantity, and transparent delivery fee before we print.',
         },
         {
-          title: 'Computer Training',
-          description:
-            'Practical, step-by-step computer literacy, office productivity (Word, Excel, PowerPoint), typesetting, and foundational IT skills.',
-        },
-        {
-          title: 'Online Registration & Book Shop',
-          description:
-            'Accurate assistance with online portal registrations, institutional applications, exam forms, plus everyday stationery and book shop supplies.',
+          title: 'Print & Mainland Doorstep Delivery',
+          detail: 'We print, package securely, and deliver directly to your doorstep anywhere within Mainland, Lagos.',
         },
       ],
     },
@@ -348,46 +368,6 @@ export const SITE_CONFIG = {
         'New Bank Verification Number (BVN) Enrollment',
         'BVN Biometric Capture & Verification Support',
         'BVN Record Update Guidance',
-      ],
-    },
-    printing: {
-      subtitle: 'Best Quality Printing Ever — From Your Comfort Zone',
-      passportPricing: [
-        { copies: '4 Copies', price: '₦750', note: 'Ready in 2 minutes' },
-        { copies: '8 Copies', price: '₦1,000', note: 'Ready in 2 minutes' },
-      ],
-      catalog: [
-        'Plastic I.D Cards',
-        'Letter Heading',
-        'Posters & Flex Banners',
-        'Wedding Cards & Invitation Cards',
-        'Complimentary / Business Cards',
-        'Calendars',
-        'Receipts & Invoice Booklets',
-        'Photocopy & Scanning',
-        'Typesetting',
-        'Laminating & Spiral Binding',
-      ],
-    },
-    posFinance: {
-      subtitle: 'Shop A400, Mammy Market, TA Lagbaja Cantonment, Ikeja · 24-Hour Services',
-      cardsSupported: ['Visa', 'Mastercard', 'Verve'],
-      offerings: [
-        {
-          title: 'POS Cash Withdrawals & Transfers',
-          description:
-            'Fast, reliable POS transactions supporting Visa, Mastercard, and Verve cards with instant transaction receipts.',
-        },
-        {
-          title: 'Daily Contribution (Thrift / Savings)',
-          description:
-            'Structured daily contribution plans helping traders, professionals, and Cantonment residents save consistently.',
-        },
-        {
-          title: 'Bill Payments & Airtime / Data',
-          description:
-            'Convenient utility bill settlements, cable TV subscriptions, and mobile top-ups at our 24-hour desk.',
-        },
       ],
     },
   },
